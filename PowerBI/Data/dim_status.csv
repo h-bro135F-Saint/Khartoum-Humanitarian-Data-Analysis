@@ -1,0 +1,5 @@
+﻿status,status_order,status_group
+Done,1,Completed
+Ongoing,2,In progress
+Waiting,3,Not started
+Stuck,4,Blocked

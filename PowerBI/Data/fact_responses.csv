@@ -1,0 +1,573 @@
+﻿response_key,response_id,locality_id,partner_id,service_type_id,status,report_status,start_date,end_date,end_date_flag,duration_days,total_cost_usd,beneficiaries,beneficiaries_male,beneficiaries_female,beneficiaries_under18,gender_split_status,beneficiary_outlier,cost_per_beneficiary,has_cost,has_beneficiaries,is_completed,report_complete,shared_grant,sector_mismatch,id_reused,purpose,achievements
+R0001,Kh-2406-0001,5,9,2,Done,Full,2024-06-01,2024-08-02,as reported,62.0,7000.0,2000,,,,not reported,False,3.5,True,True,True,True,False,False,False,Non-IDPS,"غرفة طوارئ الجريف غرب
+ •Report Date: 26/06/2023
+•Project: Shared Kitchen
+•Activities: Received a grant of 274,400 SDG for the shared kitchen project.
+•Operated from 17th to 21st July 2023 in the Fifth and Al-Qalaa neighborhoods, feeding 100 families daily, totaling 600-700 families during the period.
+•  Outcomes:Provided daily meals to vulnerable community members, including pregnant women and those with chronic illnesses.
+ •  Became a hub for activities like agricultural school.
+ •  Lessons Learned: Utilize the kitchen for additional community activities and distribution points, Recruit more volunteers.        Recommendations: Consider sustainability due to dependency on grants.
+غرفة طوارئ توتي
+• Report Date: 21/07/2023
+• Project: Supply Support for Families
+•  Activities: Purchased and distributed food supplies to mitigate living difficulties.
+•Benefited 250 families directly affected by the war.
+•Outcomes:Reduced living difficulties for some families.
+•Lessons Learned:Seek additional resources for broader coverage.
+•Recommendations:Increase support due to the high number of families in need.
+غرفة طوارئ جبرة
+   • Report Date: 20/07/2023
+ •   Project: Support for Vulnerable Families
+  •  Activities:Provided direct financial support to 7 families via bank transfers or mobile banking.   •        Outcomes: Helped families in various districts of Jabra.
+        •        Lessons Learned: Consider providing food supplies for broader support.
+غرفة طوارئ المعمورة
+        •        Report Date: 27/07/2023
+        •        Project: Financial Support for Families
+        •        Activities: Distributed 10,000 SDG each to 16 families for essential supplies.
+        •        Outcomes: Enabled families to purchase basic living necessities.
+        •        Lessons Learned: No specific future actions mentioned.
+        •        Recommendations: Adjust support questions to better reflect the community’s needs.
+غرفة طوارئ الصحافة
+        •        Report Date: 28/07/2023
+        •        Project: Fuel Support for Health Center
+        •        Activities: Purchased 8 gallons of gasoline on 27th July to power the West Health Center generator.
+        •        Outcomes:Provided free medical services to 4,569 people from various neighborhoods.
+        •        Center activities included pharmacy, laboratory, obstetrics and gynecology, general surgery, dentistry, and pediatrics.
+        •        Lessons Learned:
+        •        Center was looted and closed due to security issues.
+        •        Recommendations:
+        •        Consider improving security measures.
+        •        Document activities using available media."
+R0002,Ea-2406-0002,2,9,2,Done,Narrative only,2024-06-01,2024-07-18,as reported,48.0,7000.0,1000,,,,not reported,False,7.0,True,True,True,False,False,False,False,,
+R0003,Ba-2406-0003,1,9,2,Done,Full,2024-06-01,2024-07-11,as reported,41.0,7000.0,1500,,,,not reported,False,4.67,True,True,True,True,False,False,False,,
+R0004,Om-2406-0004,6,9,3,Done,Full,2024-06-01,2024-07-11,as reported,41.0,7000.0,2500,,,,not reported,False,2.8,True,True,True,True,False,False,False,,
+R0005,Om-2406-0005,7,9,2,Done,Full,2024-06-01,2024-08-11,as reported,70.0,7000.0,30000,,,,not reported,True,0.23,True,True,True,True,False,False,False,,
+R0006,Ka-2406-0006,4,9,2,Done,Full,2024-06-01,2024-07-11,as reported,41.0,7000.0,3500,,,,not reported,False,2.0,True,True,True,True,False,False,False,,
+R0007,Ja-2406-0007,3,9,2,Done,Full,2024-06-01,2024-07-10,as reported,40.0,7000.0,1000,,,,not reported,False,7.0,True,True,True,True,False,False,False,,
+R0008,Kh-2406-0008,5,11,3,Done,Narrative only,2024-06-05,2024-06-26,as reported,21.0,3500.0,1500,,,,not reported,False,2.33,True,True,True,False,False,False,False,,
+R0009,Ea-2406-0009,2,11,2,Done,Narrative only,2024-06-05,2024-09-12,as reported,67.0,3500.0,1400,,,,not reported,False,2.5,True,True,True,False,False,False,False,,
+R0010,Ja-2307-0001,3,11,1,Done,Full,2023-07-28,2023-09-17,as reported,49.0,3500.0,419,,,,not reported,False,8.35,True,True,True,True,False,False,False,"Providing financial allowances to the staff at Jebel Aulia Hospital. This support aimed to improve the quality of services offered to citizens, boost the morale of the medical staff, and enhance the overall efficiency and effectiveness of the hospital","Distributed allowances to the staff at Jebel Aulia Hospital amounting to 1,820,000 pounds. / Enhanced the service quality for citizens and boosted the morale of the medical staff. / Increased overall activity among the staff, improving the hospital’s efficiency, which serves a broad area covering three states. / Direct beneficiaries: 119 people. Indirect beneficiaries: approximately 300 cases daily."
+R0011,Ba-2308-0001,1,11,2,Done,Full,2023-08-03,2023-08-30,as reported,27.0,5000.0,3420,,,,not reported,False,1.46,True,True,True,True,False,False,False,,
+R0012,Ka-2308-0002,4,11,2,Done,Full,2023-08-14,2023-09-12,as reported,28.0,3500.0,26608,,,,not reported,True,0.13,True,True,True,True,False,False,False,"Repair of High Voltage Power Line: Purpose: Improve electrical infrastructure and ensure continuity of power supply. 
+Emergency Food Aid for New Shelter Center: Purpose: Provide emergency food aid for displaced persons from the war zone. 
+Emergency Food Aid for Al-Khidir Shelter Center Purpose: Provide emergency food aid for displaced persons from Al-Qamayr and Al-Khidir areas of Old Omdurman. 
+Distribution of Food Packages in the West Revolution Purpose: Purchase bulk food supplies, establish a packaging facility, and distribute 130 food packages to 130 families. 
+Establishment of Children’s Kitchen at Al-Bluk Hospital: Purpose: Establish a kitchen at Al-Bluk Hospital to provide meals to patients, accompanying mothers, medical staff, and surrounding residents. 
+Field Visit to 16 Shelter Centers: Purpose: Conduct a field visit to all shelter centers within the locality by representatives of local logistics offices.","The repair of the high voltage power line successfully restored electricity to the community, significantly improving residents’ quality of life. Emergency food aid efforts addressed critical food needs at both a new shelter center and the Al-Khidir shelter center, providing essential support to displaced individuals. Distribution of food packages in the West Revolution ensured vital supplies reached 130 families, emphasizing the effectiveness of community-based approaches in humanitarian aid. Establishment of a children’s kitchen at Al-Bluk Hospital enhanced nutritional support for patients and their families, integrating nutrition into healthcare services. Field visits to 16 shelter centers facilitated thorough assessments, guiding targeted humanitarian interventions based on direct needs and conditions observed."
+R0013,Om-2308-0003,7,11,2,Done,Full,2023-08-26,2023-09-24,as reported,28.0,6000.0,855,,,,not reported,False,7.02,True,True,True,True,False,False,False,,"The receipts indicate various discounted sales transactions at مركز مدينة النيل on August 22, 2023, totaling مرفق ایصال بنكك 200,000. These include sales of four bags of flour, four bags of lentils, a carton of sauce, four gallons of oil, 80 bags of pasta, 40 tea packets, 40 bars of laundry soap, and four bags of 8 kg soap. These transactions demonstrate significant sales activity aimed at reducing inventory and generating revenue at the center."
+R0014,Om-2308-0004,7,13,4,Done,Full,2023-08-16,2023-09-19,as reported,33.0,3000.0,6000,,,,not reported,False,0.5,True,True,True,True,False,False,False,Supporting Abu Said Hospital,"The micro-grant successfully facilitated the procurement of essential medical supplies, ensuring sufficient resources for 300 cases treated during the operational period. Additionally, it provided continuous generator fuel, supporting uninterrupted hospital operations for a month despite challenging economic and security conditions. The establishment of a shared kitchen enhanced support for hospital staff and volunteers, catering to their nutritional needs throughout the grant period."
+R0015,Kh-2309-0001,5,13,6,Done,Full,2023-09-07,2023-09-10,as reported,3.0,3000.0,5500,,,,not reported,False,0.55,True,True,True,True,False,False,False,,
+R0016,Om-2309-0002,6,3,2,Stuck,Not submitted,2023-09-10,,missing,,4000.0,500,,,,not reported,False,8.0,True,True,False,False,False,False,False,مساندة النساء بوضع تصورات عن واقعهن ومساندتهن في وضع الحرب عبر توفير حاجات النساء األساسية اليومية خالل أزمة الحرب بكل تقاطعاتها مع تيسير الصعوبات التي تواجههن في توفير ابسطها,
+R0017,Ka-2309-0003,4,3,2,Done,Full,2023-09-10,2023-11-10,as reported,60.0,2000.0,1000,,,,not reported,False,2.0,True,True,True,True,False,False,False,"The activities aimed to provide essential services and humanitarian aid in response to the crisis in Sudan. This included implementing service provisions in North Kordofan, contributing to infrastructure repairs in Central Kordofan, and addressing urgent food needs at shelter centers in West and East Revolution areas. Additionally, establishing a children’s kitchen at Al-Bluk Hospital and conducting comprehensive field visits to 16 shelter centers were pivotal in assessing and meeting critical needs across affected communities.",
+R0018,Ka-2309-0004,4,13,2,Done,Full,2023-09-16,2023-11-06,as reported,55.0,3000.0,6425,,,,not reported,False,0.47,True,True,True,True,False,False,False,,"التكافل الاجتماعي والشعور بمعاناة الاخريب ومساهمة الغرفة في توفير الخدمات الاساسية كهرباء مياة و خلال فترة الحرب الجارية ومواساة النازخين الفارين من شبح الموت و القتال و محاولة توفير مؤى مؤقت لهم , وتقديم الدعم النفسي و اللوجستي لهم ."
+R0019,Ba-2309-0005,1,13,6,Done,Full,2023-09-26,2023-11-19,as reported,51.0,3000.0,2881,,,,not reported,False,1.04,True,True,True,True,False,False,False,,
+R0020,Ja-2309-0006,3,13,5,Done,Full,2023-09-26,2023-11-09,as reported,58.0,3000.0,1130,,,,not reported,False,2.65,True,True,True,True,False,False,False,,
+R0021,Kh-2309-0007,5,13,2,Done,Full,2023-09-26,2023-11-26,as reported,90.0,3000.0,942,,,,not reported,False,3.18,True,True,True,True,False,False,False,,
+R0022,Kh-2309-0008,5,13,2,Done,Full,2023-09-16,2023-11-06,as reported,55.0,3000.0,5389,,,,not reported,False,0.56,True,True,True,True,False,False,False,,
+R0023,Om-2309-0009,6,13,2,Done,Full,2023-09-26,2024-11-11,as reported,63.0,3000.0,385,,,,not reported,False,7.79,True,True,True,True,False,False,False,,
+R0024,Ja-2309-0010,3,13,5,Done,Full,2023-09-24,2024-11-24,as reported,140.0,3000.0,346,,,,not reported,False,8.67,True,True,True,True,False,False,False,,
+R0025,Om-2310-0001,6,13,5,Done,Full,2023-10-07,2023-11-15,as reported,38.0,3000.0,1000,,,,not reported,False,3.0,True,True,True,True,False,False,False,,
+R0026,Om-2310-0002,7,13,3,Done,Full,2023-10-04,2023-12-15,as reported,70.0,3000.0,10000,,,,not reported,False,0.3,True,True,True,True,False,False,False,,
+R0027,Ea-2310-0003,2,13,5,Done,Full,2023-10-11,2023-11-09,as reported,28.0,3000.0,1070,,,,not reported,False,2.8,True,True,True,True,False,False,False,,
+R0028,Om-2310-0004,6,9,2,Stuck,Not submitted,2023-10-15,,missing,,29200.0,9000,,,,not reported,False,3.24,True,True,False,False,False,True,False,,
+R0029,Ea-2310-0005,2,9,2,Done,Full,2023-10-15,2023-12-16,as reported,61.0,30000.0,22421,,,,not reported,True,1.34,True,True,True,True,False,False,False,,
+R0030,Ba-2310-0006,1,9,2,Done,Full,2023-10-15,2023-12-31,as reported,75.0,30000.0,10000,,,,not reported,False,3.0,True,True,True,True,False,True,False,,
+R0031,Om-2310-0007,7,9,2,Done,Full,2023-10-15,2023-12-14,derived from duration,60.0,30000.0,10000,,,,not reported,False,3.0,True,True,True,True,False,True,False,,
+R0032,Ka-2310-0008,4,9,2,Done,Full,2023-10-15,2024-01-14,as reported,89.0,30000.0,10000,,,,not reported,False,3.0,True,True,True,True,False,True,False,,
+R0033,Kh-2310-0009,5,9,2,Done,Full,2023-10-15,2023-11-29,as reported,45.0,30000.0,25285,,,,not reported,True,1.19,True,True,True,True,False,False,False,,توفير المواد التمؤينية لعدد من االسر واالفراد في الديم بعدد احياها ال24 حي ساهم في مساعدتهم من الذهاب الي السوق والتعرض للخطر
+R0034,Ja-2310-0010,3,9,2,Done,Full,2023-10-15,2024-02-14,as reported,60.0,30000.0,15000,,,,not reported,False,2.0,True,True,True,True,False,False,False,,استفاد السكان من الوجبات و السالل المقدمة ما ساعدها ف سد العوز الناتج من الحرب كما ساعد تطوير البنية التحتية في توفير خدمات صحية افضل و ساعدت ال نثريات الكوادر الطبية و شجعتهم لتقديم المزيد الذي بشكل غير مباشر ساعد المرضى متلقي الخدمة
+R0035,Ka-2310-0011,4,14,6,Done,Full,2023-10-25,,missing,,7571.0,,,,,not reported,False,,True,False,True,True,False,True,False,,
+R0036,Ka-2310-0012,4,14,3,Done,Full,2023-10-18,,missing,,5000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0037,Om-2310-0013,7,14,2,Done,Full,2023-10-28,,missing,,5000.0,3450,,,,not reported,False,1.45,True,True,True,True,False,True,False,تقدیم الخدمات الطبیة والتموینیة والمحافظة علي اساسیات الحیاة من كھرباء ومیاة.,
+R0038,Om-2310-0014,6,14,2,Ongoing,Not submitted,2023-10-28,,missing,,5000.0,,,,,not reported,False,,True,False,False,False,False,False,False,تشغيل ودعم وتسير المستشفيات والمراكز الصحية في محلية امبده وتشغيل ودعم وتسير المستشفيات والمراكز الصحية في محلية امبده والعمل على توفير الخدمات الأساسية داخل المحلية مثل(مياة_كهرباء_طرق أمنه…..) والعمل على توثيق الانتهاكات داخل المحلية وعكس صورة عن الواقع المعاش داخل المحليه,
+R0039,Om-2310-0018,6,14,2,Waiting,Not submitted,2023-10-28,2023-12-04,derived from duration,37.0,,,,,,not reported,False,,False,False,False,False,False,False,False,,
+R0040,Om-2310-0019,6,14,2,Waiting,Not submitted,2023-10-28,2023-11-12,derived from duration,15.0,,,,,,not reported,False,,False,False,False,False,False,False,False,,
+R0041,Om-2310-0020,6,14,2,Waiting,Not submitted,2023-10-28,2023-11-29,derived from duration,32.0,,,,,,not reported,False,,False,False,False,False,False,False,False,,
+R0042,Ba-2310-0021,1,14,2,Ongoing,Not submitted,2023-10-28,2023-12-11,derived from duration,44.0,5000.0,,,,,not reported,False,,True,False,False,False,False,False,False,,
+R0043,Om-2310-0022,6,9,6,Done,Full,2023-10-28,2023-11-11,derived from duration,14.0,800.0,5800,,,,not reported,False,0.14,True,True,True,True,False,False,False,صيانة محولات الكهرباء والاعمدة المتأثرة بالقصف واشتباكات 28/10 والتي تسببت في انقطاع التيار منذ تاريخ القصف وحتى اللحظة وحتى الان في عدد كبير من حارات طاع الامير انقطاع كامل وبعض حارات وحدة البقعة والسالم,
+R0044,Kh-2310-0023,5,14,3,Done,Full,2023-10-18,2023-12-08,as reported,31.0,5000.0,6592,,,,not reported,False,0.76,True,True,True,True,False,False,False,,
+R0045,Kh-2310-0024,5,14,3,Done,Full,2023-10-18,2023-11-24,as reported,42.0,5000.0,2550,,,,not reported,False,1.96,True,True,True,True,False,False,False,,
+R0046,Kh-2310-0025,5,14,3,Done,Full,2023-10-18,2023-11-02,as reported,15.0,5000.0,6592,,,,not reported,False,0.76,True,True,True,True,False,False,False,,ﺗوﻓﯾر اﻟوﺟﺑﺎت ﻟﻌدد ﻛﺑﯾر ﻣن اﻷﻓراد واﻷﺳر ﻓﻲ ﺑري وﺑﺎﻟﺗﺎﻟﻲ ﻟم ﯾﺿطروا ﻟﻠﺧروج ﻣن اﻷﺣﯾﺎء واﻟﺗﻌرض ﻟﻠﺧطر. ﻛذﻟك ﺗم أﻋﺎﻧﺔ اﻟﻌدﯾد ﻣن اﻷﺳر اﻟﺗﻲ ﻓﻘدت ﻣﺻدر رزﻗﮭﺎ اﻟﯾوﻣﻲ
+R0047,Kh-2310-0026,5,14,2,Done,Full,2023-10-18,2023-11-19,as reported,32.0,4800.0,3505,,,,not reported,False,1.37,True,True,True,True,False,True,False,,
+R0048,Kh-2310-0027,5,14,2,Done,Full,2023-10-18,2023-12-01,as reported,44.0,5000.0,2500,,,,not reported,False,2.0,True,True,True,True,False,False,False,,
+R0049,Ea-2310-0028,2,14,2,Ongoing,Not submitted,2023-10-22,,missing,,5000.0,,,,,not reported,False,,True,False,False,False,False,False,False,,
+R0050,Ea-2310-0029,2,14,3,Ongoing,Not submitted,2023-10-22,,missing,,5000.0,,,,,not reported,False,,True,False,False,False,False,False,False,,
+R0051,Ea-2310-0030,2,14,2,Ongoing,Not submitted,2023-10-18,,missing,,5000.0,,,,,not reported,False,,True,False,False,False,False,False,False,,
+R0052,Ea-2310-0031,2,14,2,Ongoing,Not submitted,2023-10-18,,missing,,5000.0,,,,,not reported,False,,True,False,False,False,False,False,False,,
+R0053,Ea-2310-0032,2,14,2,Ongoing,Not submitted,2023-10-18,,missing,,5000.0,,,,,not reported,False,,True,False,False,False,False,False,False,,
+R0054,Ka-2311-0001,4,14,4,Done,Not submitted,2023-11-07,,missing,,5000.0,,,,,not reported,False,,True,False,True,False,False,False,False,,
+R0055,Ka-2311-0002,4,14,2,Done,Not submitted,2023-11-07,,missing,,5000.0,,,,,not reported,False,,True,False,True,False,False,False,False,,
+R0056,Ka-2311-0003,4,14,5,Done,Not submitted,2023-11-07,,missing,,5000.0,,,,,not reported,False,,True,False,True,False,False,False,False,دعم الغرف القاعدية بمحلية كرري بمختلف مجالاتها الخدمية,
+R0057,Ba-2311-0004,1,14,2,Done,Full,2023-11-09,2024-01-08,corrected,60.0,5000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,أدى المشروع واجبه في التأثير على الأسر والأفراد بشكل مباشر في حياتهم اليومية وذلك بتوفير ميزانية الإحتياجات الأساسية مما
+R0058,Ba-2311-0005,1,14,2,Done,Full,2023-11-12,2024-03-11,corrected,120.0,5000.0,,,,,not reported,False,,True,False,True,True,False,True,False,توفير مواد تموينية لعدد من احياء بحري _ دعم عددمن المطابخ المشتركة في االحياء _ عمليات االجالء لالسر _ شراء مستلزمات طبيه وادوية امراض مزمنة,شعور المواطن بالاطمئنان بان المكتب الطبي يسعى دائما لتلبية الحوجات و بأسرع فرصة والتعامل مع مكتب الحماية و العمل علي تحسين االليات لفتح ممرات امانه لتوفير الدواء
+R0059,Om-2311-0007,7,12,5,Done,Full,2023-11-20,2023-11-20,as reported,21.0,33000.0,687,,,,not reported,False,48.03,True,True,True,True,False,False,False,,"شكلت عمليات الاجلاء طوق النجاة لالسر التي عانت من ويالت الحصار المحكم المضروب على الفتيحاب حيث عانت من الجوع ,القصف المدفعي المكثف و المستمر , انعدام كل ضروريات الحياة و فقدت كل مدخراتها مما جعلها غير قادرة على تحمل تكاليف السفر , هذه االسر نالت فرصة للعيش من جديد و كانت عمليات االجالء بالنسبة لهم كتنفس صناعي ناجح لغريق اوشك على الموت اختناقا . فقد كان بينهم مرضى و نساء حوامل و جدوا الرعاية الصحية لالزمة في الواليات التي ذهبو اليها , كما وفر فرصة لالطفال للتواجد في بيئة امنة سليمة تسهل عليهم عملية التعافي النفسي من اضرار الحرب"
+R0060,Ea-2312-0001,2,12,2,Done,Full,2023-12-11,,missing,,15000.0,19410,,,,not reported,False,0.77,True,True,True,True,False,False,False,تحسين جودة الرعاية الصحية وتوفير خدمات صحية متكاملة لمواطني شرق النيل وتوفير الخدمات الاساسية مثل الكهرباء والمياه والمواصلات للمستشفيات وصيانة الابار وخطوط المياه ودعم وتشغيل المطابخ المشتركة للوحدات الادارية المختلفة,
+R0061,Kh-2312-0002,5,12,2,Done,Full,2023-12-11,2024-01-31,as reported,50.0,20000.0,16542,,,,not reported,False,1.21,True,True,True,True,False,False,False,,
+R0062,Ba-2312-0003,1,12,2,Done,Full,2023-12-15,2024-02-02,as reported,47.0,15000.0,6914,,,,not reported,False,2.17,True,True,True,True,False,False,False,,
+R0063,Om-2312-0004,6,10,3,Done,Full,2023-12-15,2024-01-20,as reported,35.0,7571.0,4500,,,,not reported,False,1.68,True,True,True,True,False,False,False,,
+R0064,Ja-2312-0005,3,12,6,Done,Full,2023-12-20,2024-01-28,as reported,38.0,7900.0,2030,,,,not reported,False,3.89,True,True,True,True,False,False,False,,
+R0065,Om-2312-0006,7,6,5,Done,Full,2023-12-18,,missing,,3000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0066,Kh-2312-0007,5,6,5,Done,Full,2023-12-18,2024-02-05,derived from duration,49.0,3000.0,1585,,,,not reported,False,1.89,True,True,True,True,False,False,False,,
+R0067,Om-2312-0008,7,4,5,Done,Full,2023-12-20,2024-03-10,as reported,80.0,15000.0,327,,,,not reported,False,45.87,True,True,True,True,False,False,False,إجلاء العائلات المتأثرة في منطقة الفتيحاب منطقة جنوب أم درمان,
+R0068,Ja-2312-0009,3,12,6,Done,Full,2023-12-20,2024-01-25,as reported,35.0,7900.0,31000,,,,not reported,True,0.25,True,True,True,True,False,False,False,,
+R0069,Ba-2312-0010,1,6,2,Done,Full,2023-12-18,2024-03-20,as reported,80.0,3000.0,1000,,,,not reported,False,3.0,True,True,True,True,False,False,False,,تعزيز الشعور بالاستقرار واإلطمئنان لوجود ايدي مساعده داخل األحياء والتي تمثلت في توفير الغذاء من مواد تموينية وتسهيل المعيشه إلنسان المنطقه كما ساهمت انشطة األطفال في تخفيف وطأة الحرب و االثار السلبية لها على نفوس االطفال
+R0070,Kh-2312-0011,5,6,2,Done,Full,2023-12-18,2024-04-11,as reported,93.0,3000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,"ساندت المنحه النساء بتوفير الضروريات و ساهمت في عدم خروج النساء للبحث عن إحتياجاتهن ,النساء عمومآ في الحي ساعدهم البرنامج في الخروج عن النمط المالوف وهو الخروج إلي الشارع دون خوف وساعد االطفال في استعادة الثقة بانفسهم والحماس إلي العودة إلي المدرسة وتغيرات ناجحة جدا بتوفير احتياجات المواطنين"
+R0071,Ja-2312-0012,3,6,2,Done,Full,2023-12-18,2024-02-24,as reported,66.0,3000.0,187,,,,not reported,False,16.04,True,True,True,True,False,False,False,,ساعدت المساحة الآمنة لرجوع الاطفال للاستذكار و الدراسة وساعدت المساحة الآمنة النساء و الأطفال في التقليل من الآثار النفسية السيئة للحرب بشكل مباشر عن طريق تجمعهم في مكان واحد ما زاد من التواصل الإجتماعي و مشاركة التجارب وساعدت المساحة الآمنة في توفير الوجبات للمتواجدين بالمساحة ما قلل بشكل كبير الاحساس بالقلق الناتج من عدم الدخل المادي
+R0072,Ea-2312-0013,2,6,2,Done,Full,2023-12-18,2024-03-25,as reported,85.0,3000.0,5043,,,,not reported,False,0.59,True,True,True,True,False,False,False,,
+R0073,Om-2312-0014,6,6,2,Done,Full,2023-12-18,2024-03-24,as reported,84.0,6000.0,5100,,,,not reported,False,1.18,True,True,True,True,False,False,False,,
+R0074,KH-Ja-2401-0001,3,16,3,Done,Full,2024-01-19,2024-04-15,as reported,94.0,10000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0075,KH-Ba-2401-0002,1,16,3,Done,Full,2024-01-19,,missing,,10000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0076,KH-Kh-2401-0003,5,16,3,Done,Full,2024-01-19,2024-04-25,as reported,100.0,10000.0,5000,,,,not reported,False,2.0,True,True,True,True,False,False,False,,
+R0077,KH-Ea-2401-0004,2,16,3,Done,Full,2024-01-19,,missing,,10000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0078,KH-Om-2401-0005,6,16,3,Done,Full,2024-01-19,2024-02-13,as reported,24.0,10000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0079,KH-Ba-2401-0006,1,10,3,Done,Full,2024-01-01,2024-01-25,as reported,25.0,7571.0,2700,,,,not reported,False,2.8,True,True,True,True,False,False,False,,
+R0080,KH-Om-2401-0007,7,10,3,Done,Full,2024-01-01,2024-02-25,as reported,55.0,7571.0,3725,,,,not reported,False,2.03,True,True,True,True,False,False,False,,
+R0081,KH-Ja-2401-0008,3,10,3,Done,Full,2024-01-01,2024-01-25,as reported,25.0,7571.0,2700,,,,not reported,False,2.8,True,True,True,True,False,False,False,,
+R0082,KH-Ka-2401-0009,4,10,3,Done,Financial only,2024-01-01,2024-02-10,as reported,40.0,7571.0,5000,,,,not reported,False,1.51,True,True,True,False,False,False,False,,
+R0083,KH-Ea-2401-0010,2,10,3,Done,Full,2024-01-01,2024-01-30,as reported,30.0,7571.0,2970,,,,not reported,False,2.55,True,True,True,True,False,False,False,,
+R0084,KH-Kh-2401-0011,5,10,3,Done,Full,2024-01-01,2024-01-14,as reported,14.0,7571.0,3250,,,,not reported,False,2.33,True,True,True,True,False,False,False,,
+R0085,KH-Om-2401-0012,6,4,4,Done,Full,2024-01-01,2024-04-19,as reported,90.0,2142.0,1521,,,,not reported,False,1.41,True,True,True,True,False,False,False,,
+R0086,KH-Ba-2401-0013,1,4,4,Done,Full,2024-01-01,2024-04-15,as reported,135.0,2142.0,1450,,,,not reported,False,1.48,True,True,True,True,False,False,False,,
+R0087,KH-Kh-2401-0014,5,4,4,Done,Full,2024-01-01,2024-04-24,as reported,80.0,2142.0,2108,,,,not reported,False,1.02,True,True,True,True,False,False,False,,
+R0088,KH-Ja-2401-0015,3,4,4,Done,Full,2024-01-01,2024-03-15,as reported,105.0,2142.0,5899,,,,not reported,False,0.36,True,True,True,True,False,False,False,,
+R0089,KH-Ka-2401-0016,4,4,4,Done,Full,2024-01-01,2024-02-29,as reported,59.0,2142.0,955,,,,not reported,False,2.24,True,True,True,True,False,False,False,,
+R0090,KH-Om-2401-0017,7,4,4,Done,Full,2024-01-01,2024-04-15,as reported,135.0,2142.0,1350,,,,not reported,False,1.59,True,True,True,True,False,False,False,,
+R0091,KH-Ea-2401-0018,2,4,4,Done,Full,2024-01-01,2024-01-25,as reported,25.0,2142.0,1200,,,,not reported,False,1.78,True,True,True,True,False,False,False,,
+R0092,KH-Ea-2401-0020,2,10,3,Done,Financial only,2024-01-01,2024-04-16,as reported,106.0,5142.0,,,,,not reported,False,,True,False,True,False,False,False,False,,
+R0093,Om-2402-0001,7,17,4,Done,Financial only,2024-02-28,2024-03-27,as reported,29.0,5000.0,,,,,not reported,False,,True,False,True,False,False,False,False,,
+R0094,Om-2402-0002,7,9,2,Done,Financial only,2024-02-15,,missing,,30000.0,,,,,not reported,False,,True,False,True,False,False,False,False,توفير دعم من اجل استمرار عمل المطابخ المشتركة وتوزيع السلال الغذائية ولم شمل النساء والاطفال مع اسرهم ونقل المرضى المصابين من مناطق الخطر الى مناطق امنة وتوفير دعم  مالي لتغطية الالتزامات الشخصية مع المتطوعين لضمان استمرارية العمل,
+R0095,Ka-2402-0003,4,9,2,Done,Financial only,2024-02-15,,missing,,30000.0,,,,,not reported,False,,True,False,True,False,False,False,False,تقديم الدعم التمويني لألسر الموجودة في المناطق المذكورة ل 3 وحدات في المحلية وتقديم الدعم التمويني ل مطابخ المراكز الصحية وتوفير مواد النظافة والمعدات الوقائية للمراكز الصحية,
+R0096,Om-2402-0004,6,9,2,Done,Full,2024-02-15,2024-06-08,as reported,118.0,30000.0,,,,,not reported,False,,True,False,True,True,False,True,False,سدالفجوةالغذائيه وتخفيف الاعباء المعيشيةعلي الأسر التي فقدت مصدردخلهابسبب الحرب والتقليل من مخاطر حالات التغذية ومعالجة اشكالات الخدمات وانشاء مساحة امنة للنساء والاطفال,
+R0097,Ea-2403-0001,2,5,3,Done,Full,2024-03-01,,missing,,6933.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0098,Ba-2403-0002,1,5,3,Done,Full,2024-03-01,2024-03-27,as reported,27.0,6933.0,6312,,,,not reported,False,1.1,True,True,True,True,False,False,False,,
+R0099,Ja-2403-0003,3,5,3,Done,Full,2024-03-01,2024-03-31,as reported,31.0,6933.0,7506,,,,not reported,False,0.92,True,True,True,True,False,False,False,,
+R0100,Om-2403-0004,7,5,3,Done,Full,2024-03-01,2024-04-08,as reported,39.0,6933.0,5420,,,,not reported,False,1.28,True,True,True,True,False,False,False,,
+R0101,Kh-2403-0005,5,5,3,Done,Full,2024-03-01,2024-03-26,as reported,25.0,6933.0,3761,,,,not reported,False,1.84,True,True,True,True,False,False,False,,
+R0102,Om-2403-0006,6,5,3,Done,Full,2024-03-01,2024-03-11,as reported,11.0,6933.0,6000,,,,not reported,False,1.16,True,True,True,True,False,False,False,,
+R0103,Om-2403-0007,6,5,3,Done,Full,2024-03-01,2024-03-12,corrected,11.0,6933.0,4500,,,,not reported,False,1.54,True,True,True,True,False,False,False,,
+R0104,Ea-2403-0008,2,5,3,Done,Full,2024-03-01,2024-04-23,as reported,30.0,6933.0,,,,,not reported,False,,True,False,True,True,False,False,False,توفير أدوية الامراض المزمنة لسكان منطقة سوبا شرق,
+R0105,Om-2403-0009,7,5,3,Done,Full,2024-03-01,2024-04-08,as reported,39.0,6933.0,5420,,,,not reported,False,1.28,True,True,True,True,False,False,False,,
+R0106,Ea-2403-0010,2,3,1,Done,Narrative only,2024-03-01,2024-04-04,as reported,34.0,2250.0,9450,,,,not reported,False,0.24,True,True,True,False,False,False,False,تحسين جودة الانتاج الاعلامي من خلال استخدام اجهزة حديثة وتحسين سرعة الاستجابة والتفاعل مع الاحداث الحالية,
+R0107,Kh-2403-0011,5,3,1,Done,Full,2024-03-01,2024-03-11,as reported,41.0,3000.0,3610,,,,not reported,False,0.83,True,True,True,True,False,False,False,,
+R0108,Ba-2403-0012,1,3,1,Done,Full,2024-03-01,2024-04-15,as reported,45.0,3000.0,392,,,,not reported,False,7.65,True,True,True,True,False,False,False,,عند وصول جهاز االستار لينك للمناطق على شكل مركزي وتوفير التواصل المستقر قليلا اعطي شعوراا من االطمئنان والامل داخل احياء و مناطق بحري حيث بدأت الايدي العاملة بالسعي نحو تحسين سبل العيش وتوفير المواد غذائية وتشغيل المراكز الصحية
+R0109,Ja-2403-0013,3,3,1,Done,Full,2024-03-01,2024-03-13,as reported,13.0,3000.0,210,,,,not reported,False,14.29,True,True,True,True,False,False,False,,اصبحت الصفحات على السوشال ميديا فعالة
+R0110,Ba-2403-0014,1,12,2,Done,Financial only,2024-03-16,2024-05-01,as reported,44.0,4492.36,,,,,not reported,False,,True,False,True,False,True,False,False,,
+R0111,Ea-2403-0015,2,12,6,Done,Financial only,2024-03-16,2024-04-13,as reported,27.0,8000.0,,,,,not reported,False,,True,False,True,False,False,False,False,,
+R0112,Kh-2403-0016,5,12,2,Done,Financial only,2024-03-16,2024-04-08,as reported,22.0,7547.16,,,,,not reported,False,,True,False,True,False,True,False,False,,
+R0113,Om-2403-0017,6,12,1,Done,Financial only,2024-03-16,2024-03-27,as reported,11.0,6000.0,,,,,not reported,False,,True,False,True,False,False,False,False,,
+R0114,Ka-2403-0018,4,17,4,Ongoing,Not submitted,2024-03-29,,missing,,1000.0,,,,,not reported,False,,True,False,False,False,False,False,False,,
+R0115,Kh-2403-0019,5,17,4,Ongoing,Not submitted,2024-03-29,,missing,,1000.0,,,,,not reported,False,,True,False,False,False,False,False,False,,
+R0116,Ba-2403-0020,1,17,4,Done,Full,2024-03-29,2024-05-24,as reported,54.0,1000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,الشعور بالاستقرار وتوفير مستلزمات المعامل والصيدليات
+R0117,Ja-2403-0021,3,17,4,Done,Financial only,2024-03-29,2024-05-09,as reported,42.0,1000.0,3000,,,,not reported,False,0.33,True,True,True,False,False,False,False,,
+R0118,Ea-2403-0022,2,17,4,Ongoing,Not submitted,2024-03-29,,missing,,1000.0,,,,,not reported,False,,True,False,False,False,False,False,False,,
+R0119,Ja-2403-0023,3,12,6,Done,Narrative only,2024-03-16,2024-04-26,as reported,40.0,8500.0,420,,,,not reported,False,20.24,True,True,True,False,False,False,False,,
+R0120,Ja-2403-0024,3,4,1,Done,Narrative only,2024-03-20,2024-04-26,as reported,36.0,8500.0,420,,,,not reported,False,20.24,True,True,True,False,False,False,False,,
+R0121,Ea-2403-0025,2,4,6,Done,Financial only,2024-03-20,2024-04-09,as reported,19.0,1500.0,,,,,not reported,False,,True,False,True,False,False,False,False,,
+R0122,Om-2404-0001,6,10,3,Done,Full,2024-04-04,2024-04-19,as reported,15.0,6428.57,4600,,,,not reported,False,1.4,True,True,True,True,True,False,False,,
+R0123,Ba-2404-0002,1,10,3,Done,Full,2024-04-04,,missing,,6428.57,1569,,,,not reported,False,4.1,True,True,True,True,True,False,False,,
+R0124,Om-2404-0003,7,10,3,Done,Full,2024-04-04,2024-05-18,as reported,44.0,6428.57,13500,,,,not reported,False,0.48,True,True,True,True,True,False,False,,
+R0125,Ja-2404-0004,3,10,3,Done,Full,2024-04-04,2024-05-15,as reported,41.0,6428.57,1567,,,,not reported,False,4.1,True,True,True,True,True,True,False,,
+R0126,Ka-2404-0005,4,10,3,Done,Full,2024-04-04,2024-05-20,as reported,46.0,6428.57,2674,,,,not reported,False,2.4,True,True,True,True,True,False,False,,
+R0127,Ea-2404-0006,2,10,3,Done,Full,2024-04-04,2024-05-13,as reported,39.0,6428.57,25875,25875,,,not reported,True,0.25,True,True,True,True,True,False,False,,
+R0128,Kh-2404-0007,5,10,3,Done,Full,2024-04-04,2024-04-15,as reported,11.0,6428.57,,,,,not reported,False,,True,False,True,True,True,False,False,,
+R0129,Kh-2404-0008,5,9,2,Done,Full,2024-04-25,2024-05-20,as reported,25.0,30000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0130,Ea-2404-0009,2,9,2,Done,Narrative only,2024-04-25,2024-05-21,as reported,30.0,30000.0,188765,,,,not reported,True,0.16,True,True,True,False,False,False,False,تخفيف وطأة الحرب و آثارها على مواطني محلية شرق النيل والمساهمة في توفير الغذاء لسكان بعض أحياء محلية شرق النيل عبر دعم المطابخ المشتركة و المبادرات الاهلية التي توفر الوجبات لسكان الاحياء ودعم و تشغيل المستشفيات و المراكز الصحية بالمحلية وتزفير جازولين بغرض تشغيل بعض آبار ومحطات المياه المتوقفة بالمحلية وتسهيل وصول المتطوعين القائمين بتنسيق هذه المهام بالانترنت.,
+R0131,Ba-2404-0010,1,9,2,Done,Narrative only,2024-04-25,2024-06-07,as reported,32.0,30000.0,6790,,,,not reported,False,4.42,True,True,True,False,False,True,False,تشغيل عدد (5 ) مطابخ مشتركة في خمس احياء سكنية لمدة شهر وتقديم سلال غذائية لعدد 25 أسره في الاحياء التي لاتغطيها المطابخ المركزية وتشغيل عدد ( 3 ) مراكز صحية لمده شهر وتوفيز مواد بترولية لتشغيل ابار المياة في عدد من مناطق بحري,
+R0132,Ja-2404-0011,3,9,2,Done,Financial only,2024-04-25,,missing,,30000.0,,,,,not reported,False,,True,False,True,False,False,True,False,دعم مطابخ التموين وتوزيع سالل غذائية وحل مشكلة المياه وتوفير احتياجات نسوية,
+R0133,Om-2404-0012,6,9,6,Done,Financial only,2024-04-25,,missing,,20000.0,,,,,not reported,False,,True,False,True,False,False,False,False,,
+R0134,Ba-2404-0013,1,9,6,Done,Full,2024-04-25,,missing,,20000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0135,Om-2404-0014,7,9,6,Done,Financial only,2024-04-25,2024-05-23,as reported,28.0,20000.0,,,,,not reported,False,,True,False,True,False,False,True,False,توفير دعم من اجل استمرار عمل المطابخ المشتركة في امدرمان جنوب وامدرمان القديمة، وتوزيع السلال الغذائية على الاسر الاكثر حوجة في منطقة امدرمان جنوب،العمل على صيانة الخدمات الاساسية كهرباء ومياه  في امدرمان القديمة وتغطية الالتزامات الضرورية للمتطوعين لضمان استمرارية العمل,
+R0136,Ja-2404-0015,3,9,6,Done,Financial only,2024-04-25,2024-05-25,derived from duration,30.0,20000.0,,,,,not reported,False,,True,False,True,False,False,True,False,صيانة الكهرباء والمياة بالمنطقة وتشغيل المطابخ المجتمعية,
+R0137,Ka-2404-0016,4,9,6,Done,Financial only,2024-04-25,2024-06-11,as reported,46.0,20000.0,,,,,not reported,False,,True,False,True,False,False,False,False,,
+R0138,Ea-2404-0017,2,9,6,Done,Financial only,2024-04-25,2024-05-21,as reported,26.0,20000.0,,,,,not reported,False,,True,False,True,False,False,False,False,,
+R0139,Kh-2404-0018,5,9,6,Done,Narrative only,2024-04-25,,missing,,20000.0,,,,,not reported,False,,True,False,True,False,False,False,False,,
+R0140,Om-2404-0019,6,12,1,Done,Full,2024-04-10,,missing,,7913.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0141,Ka-2404-0020,4,12,1,Done,Full,2024-04-10,,missing,,1022.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0142,Ba-2404-0021,1,12,1,Done,Financial only,2024-04-10,,missing,,1522.0,,,,,not reported,False,,True,False,True,False,False,False,False,,
+R0143,Ja-2404-0022,3,12,1,Done,Full,2024-04-10,,missing,,1383.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0144,Ea-2404-0023,2,12,1,Done,Narrative only,2024-04-10,2024-04-13,as reported,3.0,3325.0,,,,,not reported,False,,True,False,True,False,False,False,False,,
+R0145,Kh-2404-0024,5,12,1,Done,Narrative only,2024-04-16,2024-04-21,corrected,5.0,6770.0,,,,,not reported,False,,True,False,True,False,False,False,False,,ساهمت المنحه في دعم المطابخ القائمة علي الجهد الزاتي و عدم توقفها نسبه لارتفاع الاسعار والضائقه المعيشه التي تمر بها البلاد وتم التأكيد وضمان توفر وجبة على األقل يوميا لسكان عدد من مربعات القطاع من منطقة اركويت
+R0146,Om-2404-0035,7,12,1,Done,Full,2024-04-16,2024-04-23,as reported,7.0,2885.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0147,Om-2404-0036,6,4,4,Done,Financial only,2024-04-14,2024-04-24,as reported,10.0,5142.86,,,,,not reported,False,,True,False,True,False,True,False,False,,
+R0148,Ba-2404-0037,1,4,4,Done,Full,2024-04-14,2024-05-09,as reported,25.0,5143.0,8976,,,,not reported,False,0.57,True,True,True,True,False,False,False,,شعور المواطن بالاطمئنان بان المكتب الطبي يسعى دائما لتلبية الحوجات والتعامل مع مكتب الحماية والعمل على تحسين الاليات لفتح ممرات امنة لتوفير الدواء
+R0149,Om-2404-0038,7,4,4,Done,Full,2024-04-14,2024-05-30,as reported,46.0,5142.86,,,,,not reported,False,,True,False,True,True,True,False,False,,المساهمة الفعالة في توفير السلع الضرورية وتوفير وجبات لعدد مقدر من المتاثرين من الحرب لنتيجة للنزوح واستمرار الامداد الغذائي في منطقة امدرمان القديمة وكرري
+R0150,Ja-2404-0039,3,4,4,Done,Full,2024-04-14,2024-05-13,as reported,29.0,5142.86,17500,,,,not reported,False,0.29,True,True,True,True,True,False,False,,ساعدت في توفير ادوية الامراض المزمنة وساعدت في توفير المحاليل للمراكز الصحية كما ساعدت في توصيل المياه للمنازل
+R0151,Ka-2404-0040,4,4,4,Done,Financial only,2024-04-14,2024-06-02,as reported,42.0,5142.86,,,,,not reported,False,,True,False,True,False,True,False,False,,
+R0152,Ea-2404-0041,2,4,3,Done,Full,2024-04-14,2024-05-24,as reported,40.0,5142.86,18650,,,,not reported,False,0.28,True,True,True,True,True,False,False,,
+R0153,Kh-2404-0042,5,4,4,Done,Full,2024-04-14,2024-05-25,as reported,41.0,5142.86,6000,,,,not reported,False,0.86,True,True,True,True,True,False,False,توفير سلال غذائية بصورة بسيطة الي الاسر الاكثر حوجة مع استهداف الاسر التي لديها اطفال وكبار سن,توفير المواد التمؤينية لعدد من الاسر والافراد في الديم بعدد احياها ال24 حي ساهم في مساعدتهم من الذهاب الي السوق والتعرض للخطر
+R0154,Om-2404-0043,6,3,3,Done,Full,2024-04-20,2024-04-24,as reported,4.0,3000.0,3800,,,,not reported,False,0.79,True,True,True,True,False,False,False,الحد من العجز الغذائي في المحلية,
+R0155,Om-2404-0044,6,3,4,Done,Narrative only,2024-04-22,,missing,,2685.0,,,,,not reported,False,,True,False,True,False,False,False,False,توفير معينات عمل المرصد ، تقديم رعاية صحية لمصاب برائش دانة في الظهر,
+R0156,Ea-2404-0045,2,3,1,Done,Narrative only,2024-04-24,2024-05-26,as reported,28.0,3000.0,18,,,,not reported,False,166.67,True,True,True,False,False,False,False,,التمكن من التواصل مع عدد من مشرفي الغرف القاعدية بعد توفير دعم للرصيد وتطور عمل المونتاج وتصميم البوسترات والحصول على الصور والفيديوهات بجودة أفضل بعد توفير أجهزة حديثةووصول صور من المراكز الصحية والمطابخ بصورة دورية.
+R0157,Om-2404-0046,7,3,1,Done,Full,2024-04-24,2024-05-16,as reported,22.0,3000.0,4,,,,not reported,False,750.0,True,True,True,True,False,False,False,دعم مكتب الاعلام,"المساهمة الفعالة في رصد الانتهاكات والاوضاع الانسانية التي يتعرض لها
+مواطني وسكان منطقة امدرمان القديمة"
+R0158,Ka-2404-0047,4,3,1,Done,Full,2024-04-25,2024-06-01,as reported,35.0,3000.0,22,,,,not reported,False,136.36,True,True,True,True,False,False,False,تغطية حوجة المكتب الاعلامي بكرري,
+R0159,Wo-2405-0001,8,15,5,Stuck,Not submitted,2024-05-09,2024-06-01,as reported,21.0,4225.0,2500,0,0,2500,consistent (adults + under-18 = total),False,1.69,True,True,False,False,False,False,False,,
+R0160,Wo-2405-0002,8,15,1,Done,Full,2024-05-09,2024-06-01,as reported,21.0,6114.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0161,Wo-2405-0003,8,15,1,Done,Full,2024-05-09,2024-06-01,as reported,21.0,649.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0162,Wo-2405-0004,8,2,1,Done,Full,2024-05-01,2024-06-30,as reported,60.0,,,,,,not reported,False,,False,False,True,True,False,False,False,,
+R0163,Wo-2405-0005,8,2,1,Done,Full,2024-05-01,2024-06-30,as reported,60.0,,,,,,not reported,False,,False,False,True,True,False,False,False,,
+R0164,Wo-2405-0006,8,2,1,Done,Full,2024-05-01,2024-06-30,as reported,60.0,1000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0165,Wo-2405-0007,8,2,1,Done,Full,2024-05-01,2024-06-30,as reported,60.0,649.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0166,Ea-2405-0008,2,9,2,Done,Full,2024-05-21,2024-07-01,as reported,21.0,20000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,"الصحة (Health)
+
+        1.        توفير مركز الجريف شرق الصحي
+        2.        وقود لتشغيل مولد مركز غسيل الكلى بمستشفى ألبان جديد
+        3.        ترحيل معدات طبية لمركز الشهيدة ندى الصحي
+        4.        أغراض من عدة مواقع لمركز الشهيدة ندى الصحي
+عدد الأنشطة: 4
+
+الحماية (Protection)
+
+        1.        تكاليف ترحيل مريض إلى المستشفى للعلاج
+
+الخدمات (WASH)
+
+        1.        وقود لتشغيل محطة مياه الوابور النهري
+        2.        وقود محطات مياه وحدة السالم العدد 3
+        3.        وقود لتشغيل محطة مياه حي النصر مربع 25
+        4.        وقود لتشغيل محطة مياه حي النصر مربع 25
+        5.        وقود لتشغيل محطة مياه حي الباقير
+        6.        وقود لتشغيل محطة مياه الشقيلة
+        7.        وقود لتشغيل محطة مياه حي الهدى
+        8.        وقود لتشغيل محطات مياه بوحدة عدبابكر
+        9.        وقود لتشغيل محطات مياه الوادي الأخضر
+        10.      وقود لتشغيل مولد مركز حي النصر الصحي
+
+عدد الأنشطة: 10
+
+غرفة الاستجابة النسوية (Women ERR)
+
+        1.        مواد غذائية لدعم طارئ لأسر محتاجة متفرقة
+
+عدد الأنشطة: 1
+
+الملخص
+
+الغذاء (Food): 25 أنشطة
+الصحة (Health): 4 أنشطة
+الحماية (Protection): 1 أنشطة
+بناء القدرات (Capacity Building): 0 أنشطة
+الخدمات (WASH): 10 أنشطة
+غرفة الاستجابة النسوية (Women ERR): 1 أنشطة"
+R0167,Ba-2405-0009,1,9,2,Done,Full,2024-05-21,2024-07-08,as reported,48.0,20000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0168,Kh-2405-0010,5,9,2,Done,Full,2024-05-21,2024-07-08,as reported,48.0,20000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0169,Ja-2405-0011,3,9,2,Done,Financial only,2024-05-21,2024-07-08,as reported,48.0,20000.0,,,,,not reported,False,,True,False,True,False,False,False,False,,
+R0170,Om-2405-0012,6,9,2,Done,Full,2024-05-21,2024-07-08,as reported,20.0,20000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0171,Om-2405-0013,7,9,2,Done,Full,2024-05-21,2024-07-08,as reported,48.0,20000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0172,Ka-2405-0014,4,9,2,Done,Full,2024-05-21,2024-07-08,as reported,48.0,20000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0173,Om-2405-0015,6,8,3,Done,Full,2024-05-01,2024-05-05,as reported,5.0,7700.0,3500,,,,not reported,False,2.2,True,True,True,True,False,False,False,,
+R0174,Kh-2405-0016,5,8,3,Done,Full,2024-05-01,2024-05-10,as reported,10.0,7700.0,12000,,,,not reported,False,0.64,True,True,True,True,False,False,False,,
+R0175,Ka-2405-0017,4,8,3,Done,Full,2024-05-01,2024-05-07,as reported,7.0,7700.0,1330,,,,not reported,False,5.79,True,True,True,True,False,False,False,,
+R0176,Ba-2405-0018,1,8,3,Done,Full,2024-05-01,2024-05-06,as reported,6.0,7700.0,5090,,,,not reported,False,1.51,True,True,True,True,False,False,False,,
+R0177,Om-2405-0019,7,8,3,Done,Full,2024-05-01,2024-05-06,as reported,6.0,7700.0,600,,,,not reported,False,12.83,True,True,True,True,False,False,False,,
+R0178,Ja-2405-0020,3,8,3,Done,Full,2024-05-01,2024-05-12,as reported,12.0,7700.0,1000,,,,not reported,False,7.7,True,True,True,True,False,False,False,,
+R0179,Ea-2405-0021,2,8,3,Done,Full,2024-05-01,2024-05-03,as reported,3.0,7700.0,28300,,,,not reported,True,0.27,True,True,True,True,False,False,False,,
+R0180,Kh-2405-0021,5,12,2,Done,Full,2024-05-28,,missing,,6428.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0181,Ba-2405-0022,1,12,2,Done,Full,2024-05-25,,missing,,6428.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0182,Om-2405-0023,7,12,2,Done,Full,2024-05-28,,missing,,6432.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0183,Ea-2405-0024,2,12,2,Done,Full,2024-05-24,,missing,,6428.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0184,Ja-2405-0025,3,12,2,Done,Full,2024-05-25,,missing,,6428.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0185,Om-2405-0026,6,12,2,Done,Financial only,2024-05-24,,missing,,6428.0,,,,,not reported,False,,True,False,True,False,False,False,False,,
+R0186,Ka-2405-0027,4,12,2,Done,Full,2024-05-28,,missing,,6428.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0187,Kh-2405-0029,5,14,3,Done,Full,2024-05-01,,missing,,40000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0188,Ba-2405-0030,1,14,3,Done,Full,2024-05-01,,missing,,40000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0189,Om-2405-0031,7,14,3,Done,Full,2024-05-01,,missing,,40000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0190,Ea-2405-0032,2,14,3,Done,Full,2024-05-01,,missing,,40000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0191,Ja-2405-0033,3,14,3,Done,Full,2024-05-01,,missing,,30000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0192,Om-2405-0034,6,14,3,Done,Full,2024-05-01,,missing,,30000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0193,Ka-2405-0000,4,14,3,Done,Full,2024-05-01,,missing,,25000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0194,Om-2406-0001,6,8,6,Done,Financial only,2024-06-01,2024-06-11,as reported,10.0,6166.0,7500,,,,not reported,False,0.82,True,True,True,False,False,False,False,,"Ombada Emergency Room managed to sustain a well, supply fuel for two additional wells in Al Salam neighborhood, and set up solar panels in neighborhoods 16 and 17. This initiative effectively ended the residents' year-long struggle with thirst, resolved the area's water crisis, and enhanced the quality of life for the citizens. Additionally, it enabled the local medical unit to deliver its services more effectively"
+R0195,Ba-2406-0002,1,8,6,Done,Narrative only,2024-06-01,2024-06-12,corrected,,6166.0,12000,,,,not reported,False,0.51,True,True,True,False,False,False,False,,جهودنا ومجهودكم أدا إلى تعزيز شعور االستقرار واالطمئنان في المحلية واالحياء من خالل توفير يد
+R0196,Om-2406-0003,7,8,6,Done,Full,2024-06-01,2024-06-12,as reported,11.0,6166.0,5000,,,,not reported,False,1.23,True,True,True,True,False,False,False,,المساهمة الفعالة في تنفيذ مشروع سقيا لتوفير مياه الشرب لسطان المنطقة
+R0197,Ja-2406-0004,3,8,6,Done,Full,2024-06-01,2024-06-13,as reported,12.0,4110.0,70000,,,,not reported,True,0.06,True,True,True,True,False,False,False,,"As a result of maintaining two stations and three water wells, the humanitarian conditions in Jabal Awliya locality improved, and drinking water provided to over 70,000 residents."
+R0198,Ka-2406-0005,4,8,6,Done,Full,2024-06-01,,missing,,6166.0,8543,,,,not reported,False,0.72,True,True,True,True,False,False,False,,ساهم المشروع في تقليل صرف المستشفى للوقود و حفظ األدوية و اللقاحات من التلف و في
+R0199,Ea-2406-0006,2,8,6,Done,Full,2024-06-01,2024-06-10,as reported,7.0,6166.0,17000,,,,not reported,False,0.36,True,True,True,True,False,False,False,,"Umm Dawanban Hospital installed a solar energy system that fulfilled the energy requirements of the emergency department pharmacy, drug store, immunization  department, and statistics department. This ensured continuous service, prevented the spoilage of medicines and vaccines, and enhanced the environment for both patients and medical staff"
+R0200,Kh-2406-0007,5,8,6,Done,Financial only,2024-06-01,2024-06-13,as reported,13.0,6166.0,31696,,,,not reported,True,0.19,True,True,True,False,False,False,False,,"Clean drinking water was supplied by fueling 14 generators to pump water in multiple neighborhoods for 4 days. Additionally, fuel was provided to operate the health center in Al-Jarif West for 10 days, and contributions were made to purchase solar energy equipment for a water pump in Al-Riadh neighborhood."
+R0201,Om-2406-0008,6,8,5,Done,Financial only,2024-06-10,2024-06-11,as reported,1.0,2500.0,378,,,,not reported,False,6.61,True,True,True,False,False,False,False,,
+R0202,Ba-2406-0009,1,8,5,Done,Full,2024-06-10,2024-06-17,as reported,30.0,2500.0,390,74,156,160,consistent (adults + under-18 = total),False,6.41,True,True,True,True,False,False,False,,"تحسين الحالة النفسية األطفال زيادة حماس الاطفال لألنشطة المقدمة والمطالبة بمواصلة االنشطة وزيادة رغبة األطفال في االنخراط في المناشط التعليمية وتمكين النساء أدت األنشطة إلى زيادة وعي النساء بحقوقهن وتعزيز ثقتهن
+بأنفسهن"
+R0203,Om-2406-0010,7,8,5,Done,Full,2024-06-10,,missing,,2500.0,246,0,169,77,consistent (adults + under-18 = total),False,10.16,True,True,True,True,False,False,False,,
+R0204,Ja-2406-0011,3,8,5,Done,Full,2024-06-10,,missing,,2500.0,462,0,130,332,consistent (adults + under-18 = total),False,5.41,True,True,True,True,False,False,False,,
+R0205,Ka-2406-0012,4,8,5,Done,Full,2024-06-10,,missing,,2500.0,280,0,160,120,consistent (adults + under-18 = total),False,8.93,True,True,True,True,False,False,False,,
+R0206,Ea-2406-0013,2,8,5,Done,Full,2024-06-10,2024-06-15,as reported,5.0,2500.0,230,0,90,140,consistent (adults + under-18 = total),False,10.87,True,True,True,True,False,False,False,,
+R0207,Kh-2406-0014,5,8,5,Done,Full,2024-06-10,2024-06-13,as reported,3.0,2500.0,2240,0,1750,490,consistent (adults + under-18 = total),False,1.12,True,True,True,True,False,False,False,,
+R0208,Om-2406-0015,6,8,3,Done,Financial only,2024-06-01,,missing,,10000.0,,,,,not reported,False,,True,False,True,False,False,False,False,,-
+R0209,Om-2406-0016,7,8,3,Done,Financial only,2024-06-01,,missing,,2500.0,,,,,not reported,False,,True,False,True,False,False,False,False,,
+R0210,Ja-2406-0017,3,8,3,Done,Narrative only,2024-06-01,,missing,,5000.0,12000,,,,not reported,False,0.42,True,True,True,False,False,False,False,,استفاد السكان من الوجبات المقدمة ما ساعدها ف سد الفجوة الغذائية الناتجة من الحرب كما نسعى لتغطية المزيد من الحوجات الغذائية
+R0211,Ea-2406-0018,2,8,3,Done,Full,2024-06-01,2024-06-11,as reported,10.0,413.0,2000,,,,not reported,False,0.21,True,True,True,True,False,False,False,,تخفيف حدة الجوع و تأمين وجبة لسكان المنطقة و النازحين
+R0212,Kh-2406-0019,5,5,3,Done,Full,2024-06-01,,missing,,2500.0,2000,,,,not reported,False,1.25,True,True,True,True,False,False,False,,
+R0213,Kh-2406-0020,5,12,2,Done,Full,2024-06-24,,missing,,13572.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0214,Ba-2406-0021,1,12,2,Done,Full,2024-06-27,,missing,,3572.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0215,Om-2406-0022,7,12,2,Done,Full,2024-06-27,,missing,,3568.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0216,Ea-2406-0023,2,12,2,Done,Full,2024-06-24,,missing,,13572.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0217,Ja-2406-0024,3,12,2,Done,Full,2024-06-24,,missing,,3572.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0218,Om-2406-0025,6,12,2,Done,Financial only,2024-06-24,,missing,,3572.0,,,,,not reported,False,,True,False,True,False,False,False,False,,
+R0219,Ka-2406-0026,4,12,2,Done,Full,2024-06-24,,missing,,3572.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0220,Om-2406-0027,7,10,2,Done,Full,2024-06-29,,missing,,14000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0221,Ja-2406-0028,3,10,2,Done,Full,2024-06-29,,missing,,10000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0222,Ba-2407-0001,1,4,3,Done,Full,2024-07-01,2024-07-20,as reported,20.0,9000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0223,Om-2407-0002,6,4,6,Done,Full,2024-07-01,2024-07-20,as reported,20.0,9000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0224,Ea-2407-0003,2,4,4,Done,Full,2024-07-01,2024-07-21,as reported,21.0,1000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0225,Ka-2407-0004,4,4,3,Done,Full,2024-07-01,2024-07-20,as reported,20.0,400.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0226,Kh-2407-0005,5,4,1,Done,Full,2024-07-01,2024-07-20,as reported,20.0,1300.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0227,Ja-2407-0006,3,4,6,Done,Full,2024-07-01,2024-07-20,as reported,20.0,2500.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0228,Om-2407-0007,7,4,2,Done,Full,2024-07-01,2024-07-20,as reported,20.0,800.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0229,Ea-2407-0008,2,5,3,Done,Full,2024-07-05,2024-07-15,as reported,10.0,11885.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0230,Kh-2407-0009,5,5,3,Done,Full,2024-07-05,2024-07-12,as reported,7.0,5942.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0231,Ka-2407-0010,4,5,3,Done,Full,2024-07-05,2024-07-15,as reported,10.0,11885.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0232,Ba-2407-0011,1,5,3,Done,Full,2024-07-05,2024-07-12,as reported,7.0,11885.0,,,,,not reported,False,,True,False,True,True,False,False,False,,"تم تنفيذ عدد من الأنشطة لدعم المطابخ المشتركة وحوافز المتطوعين في الفترة من 6 يوليو إلى 15 يوليو. في القرى المتحدة، تم دعم 3,650 أسرة و18,250 فرد بمواد تموينية لـ 18 مطبخ خلال الفترة من 6/7 إلى 13/7. أما في وسط بحري، فقد تم دعم 2,030 أسرة و10,150 فرد بمواد تموينية لـ 12 مطبخ خلال الفترة من 9/7 إلى 15/7. بالإضافة إلى ذلك، تم تقديم حوافز ونثريات للمتطوعين، حيث تم دعم 20 متطوعاً في يوم 12/7."
+R0233,Ea-9912-0001,2,5,3,Done,Full,,,missing,,9100.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0234,Kh-9912-0002,5,5,3,Done,Full,,,missing,,9100.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0235,Ka-9912-0003,4,5,3,Done,Full,,,missing,,9100.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0236,Ba-9912-0004,1,5,3,Done,Full,,,missing,,9100.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0237,Kh-2408-0005,5,12,2,Done,Full,2024-08-05,2024-08-28,as reported,20.0,18200.0,13547,5426,3963,4158,consistent (adults + under-18 = total),False,1.34,True,True,True,True,False,False,False,,"تم تنفيذ عدد من الأنشطة لدعم المطابخ المشتركة وحوافز المتطوعين في الفترة من 6 يوليو
+ إلى 15 يوليو. في القرى المتحدة، تم دعم 3,650 أسرة و18,250 فرد بمواد تموينية لـ 18 مطبخ 
+خلال الفترة من 6/7 إلى 13/7. أما في وسط بحري، فقد تم دعم 2,030 أسرة و10,150 فرد بمواد 
+تموينية لـ 12 مطبخ خلال الفترة من 9/7 إلى 15/7. بالإضافة إلى ذلك، تم تقديم حوافز ونثريات
+ للمتطوعين، حيث تم دعم 20 متطوعاً في يوم 12/7."
+R0238,Ea-2408-0006,2,12,2,Done,Full,2024-08-05,2024-08-24,as reported,21.0,18200.0,28770,10817,7231,10722,consistent (adults + under-18 = total),True,0.63,True,True,True,True,False,False,False,,
+R0239,Om-2408-0007,6,12,2,Done,Full,2024-08-05,2024-08-25,as reported,22.0,18200.0,11373,,,,not reported,False,1.6,True,True,True,True,False,False,False,,
+R0240,Om-2408-0008,7,12,2,Done,Full,2024-08-05,2024-09-04,derived from duration,30.0,18200.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0241,Ka-2408-0009,4,12,2,Done,Full,2024-08-05,2024-08-19,as reported,14.0,18200.0,,,,,not reported,False,,True,False,True,True,False,False,False,توفير ادوية مجانية لتخفيف من متضرري الحرب,
+R0242,Ja-2408-0010,3,12,2,Done,Full,2024-08-05,2024-09-04,derived from duration,30.0,18200.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0243,Ba-2408-0011,1,12,2,Done,Full,2024-08-05,2024-09-04,derived from duration,30.0,18200.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0244,Om-2408-0012,7,12,2,Done,Full,2024-08-05,2024-09-04,derived from duration,30.0,9100.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0245,Kh-2408-0013,5,6,9,Done,Full,2024-08-19,2024-10-19,as reported,60.0,4600.0,2162,40,1822,300,consistent (adults + under-18 = total),False,2.13,True,True,True,True,False,False,False,,"Positive Impacts
+• Psychosocial and Economic Relief: 
+    • Women and children benefitted from reduced exposure to danger by receiving essential items directly at home.
+    • Workshops empowered women with knowledge about health, hygiene, and education.
+• Health Benefits: Immediate response to the spread of diseases like dengue fever through medical aid and awareness sessions."
+R0246,Ea-2408-0014,2,6,9,Done,Full,2024-08-15,2024-10-19,as reported,64.0,4600.0,1294,0,1005,289,consistent (adults + under-18 = total),False,3.55,True,True,True,True,False,False,False,,"Key Achievements
+1.  Psychosocial Relief:
+        •  Created safe environments that reduced stress for women and children.
+        •   Promoted peaceful coexistence in war-affected neighborhoods.
+2. Health Access:
+        •   Improved access to essential reproductive health and surgical services for women in need.
+        •   Enabled ongoing treatment for chronic illnesses.
+3. Community Empowerment:
+        •   Mobilized and supported local volunteers to sustain activities in challenging environments."
+R0247,Om-2408-0015,6,6,9,Done,Full,2024-08-20,,missing,,4600.0,1220,80,790,350,consistent (adults + under-18 = total),False,3.77,True,True,True,True,False,False,False,إنشاء مساحات تعليمية وترفيهية للأطفال، دعم النساء في صناعة منتجات منزلية، وورش دعم نفسي وصحي.توفير احتياجات خاصة بالنساء، شملت منتجات أساسية.,"Key Activities and Outputs
+        1.        Support for Women and Children
+        •        Conducted various activities across multiple locations, including creating:
+        •        Educational spaces for children.
+        •        Safe spaces for women.
+        •        Home-based production initiatives for women.
+        •        Recreational activities for children.
+        •        Psychosocial support and health awareness workshops.
+        •        Impact: Reached 630 individuals.
+        2.        Distribution of Women’s Needs
+        •        Provided essential supplies for women in various neighborhoods.
+        •        Impact: Benefited 390 individuals.
+
+Impact on Beneficiaries
+        •        Improved Psychosocial Well-being: Enhanced the emotional and mental state of women and children in the targeted areas.
+        •        Increased Productivity: Empowered women with skills to produce goods and contribute economically to their households.
+        •        Wide Reach:
+        •        Total direct beneficiaries: 1,020 individuals (inclusive of support activities and distributions).
+        •        Additional breakdown:
+        •        Males: 790
+        •        Females: 80
+        •        Boys (under 18): 150
+        •        Girls (under 18): 200
+
+Geographic Coverage
+        •        Activities spanned over 15+ locations in Dar Al-Salam, Ombada, and surrounding neighborhoods."
+R0248,Om-2408-0016,7,6,9,Done,Full,2024-08-21,,missing,,4600.0,1740,320,750,670,consistent (adults + under-18 = total),False,2.64,True,True,True,True,False,False,False,,"Summary of Implemented Activities
+        1.        Provision of Hygiene Items for Women (Shelter: Block 8, Boys)
+        •        Distributed sanitary pads, internal clothing, and personal hygiene items.
+        •        Beneficiaries: 180 women.
+        2.        Provision of Hygiene Items for Children (Shelter: Block 8, Boys)
+        •        Provided diapers, milk, toys, and personal hygiene products.
+        •        Beneficiaries: 160 children.
+        3.        Provision of Hygiene Items for Women (Shelter: Block 8, Girls)
+        •        Distributed sanitary pads, internal clothing, and hygiene items.
+        •        Beneficiaries: 180 women.
+        4.        Provision of Hygiene Items for Children (Shelter: Block 8, Girls)
+        •        Distributed diapers, milk, toys, and personal hygiene products.
+        •        Beneficiaries: 160 children.
+        5.        Provision of Hygiene Items for Women (Shelter: Block 10)
+        •        Distributed sanitary pads, clothing, and hygiene products.
+        •        Beneficiaries: 195 women.
+        6.        Provision of Hygiene Items for Children (Shelter: Block 10)
+        •        Provided toys, diapers, milk, and hygiene products.
+        •        Beneficiaries: 195 children."
+R0249,Ka-2408-0017,4,6,9,Done,Full,2024-08-18,,missing,,4600.0,590,0,590,0,consistent (adults + under-18 = total),False,7.8,True,True,True,True,False,False,False,"1. Psychological support for women affected by war: Participating in group sessions with psychological trainers and engaging in social women’s activities in groups.
+2. Income generation through training in henna craft and homemade soap: Helping women affected by war find an additional source of income within their geographical area.
+3. Training in homemade soap production: Providing women with skills to create a sustainable income source.
+4. Distribution of Karama Baskets: Addressing women’s health needs and supporting disabled beneficiaries by providing essential items.",
+R0250,Ja-2408-0018,3,6,9,Done,Full,2024-08-15,,missing,,4600.0,2540,500,1020,1020,consistent (adults + under-18 = total),False,1.81,True,True,True,True,False,False,False,,"Summary of Implemented Activities
+1. Educational and Recreational Activities for Children
+       Activities:
+        •        Educational sessions, including scientific competitions.
+        •        Recreational activities such as sports (football, volleyball, and rope pulling).
+        •        Location: Abu Adam Safe Space.
+       Beneficiaries:
+        •        520 children participated in educational activities.
+        •        500 children benefited from recreational activities.
+2. Psychological Support for Women Activities:
+        •        Group therapy sessions for trauma recovery.
+        •        Location: Abu Adam Safe Space.
+        Beneficiaries: 200 women.
+3. Distribution of Women’s Items Provided:
+        •        Sanitary pads and other essential hygiene products.
+        •        Location: South Hassam.
+        Beneficiaries: 200 women.
+4. Provision of Meals for Children and Women Activities:
+        •        Delivered meals at the educational center and safe spaces.
+        •        Location: Abu Adam and other centers."
+R0251,Ba-2408-0019,1,6,9,Done,Full,2024-08-17,,missing,,4600.0,1524,95,1129,300,consistent (adults + under-18 = total),False,3.02,True,True,True,True,False,False,False,,"Summary of Implemented Activities
+        1.        Support for Women with Sanitary and Personal Hygiene Needs
+        •        Details: Distribution of sanitary pads, hygiene supplies, and personal items to women across various locations.
+        •        Beneficiaries: 95 individuals in Al-Danagla, 415 in Al-Samrab, 129 in Shambat.
+        2.        Medical Support for Pregnant Women
+        •        Details: Provided medicines and check-up assistance to pregnant women.
+        •        Beneficiaries: 300 in Al-Qurashat.
+        3.        Psychological Support Sessions
+        •        Details: Conducted group therapy sessions to support women experiencing trauma from violence and displacement.
+        •        Beneficiaries: 62 women across multiple sessions in Al-Qurashat.
+        4.        Provision of Miscellaneous Items for Women
+        •        Details: Delivered essential items to displaced women in need.
+        •        Beneficiaries: 200 in Al-Qurashat.
+        5.        Volunteer Support
+        •        Details: Provided financial incentives to volunteers to support logistical efforts and ensure smooth activity execution.
+        •        Beneficiaries: 23 online volunteers."
+R0252,Om-2408-0020,6,5,3,Done,Full,2024-08-18,2024-09-18,as reported,31.0,9100.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0253,Ja-2408-0028,3,5,3,Done,Full,2024-08-18,2024-09-18,as reported,31.0,9100.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0254,Om-2408-0029,7,5,3,Done,Full,2024-08-18,2024-09-18,as reported,31.0,9100.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0255,Kh-2408-0030,5,5,3,Done,Full,2024-08-18,2024-09-18,as reported,31.0,9100.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0256,Ja-2408-0031,3,14,3,Done,Full,2024-08-19,2024-09-03,derived from duration,15.0,40000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0257,Om-2408-0032,6,14,3,Done,Full,2024-08-19,2024-09-03,derived from duration,15.0,45000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0258,Om-2408-0033,7,14,3,Done,Full,2024-08-19,2024-09-03,derived from duration,15.0,40000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0259,Ea-2408-0034,2,14,3,Done,Full,2024-08-19,2024-09-03,derived from duration,15.0,40000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0260,Kh-2408-0035,5,14,3,Done,Full,2024-08-19,2024-09-03,derived from duration,15.0,45000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0261,Ka-2408-0036,4,14,3,Done,Full,2024-08-19,2024-09-03,derived from duration,15.0,30000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0262,Ba-2408-0037,1,14,3,Done,Full,2024-08-19,2024-09-03,derived from duration,15.0,10000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0263,Ja-2408-0038,3,18,3,Done,Full,2024-08-01,,missing,,4000.0,420,,,,not reported,False,9.52,True,True,True,True,False,False,False,,
+R0264,Ea-2408-0039,2,18,3,Done,Full,2024-08-01,,missing,,4000.0,400,,,,not reported,False,10.0,True,True,True,True,False,False,False,,
+R0265,Kh-2408-0041,5,18,3,Done,Full,2024-08-01,,missing,,16000.0,1600,,,,not reported,False,10.0,True,True,True,True,False,False,False,,
+R0266,Ka-2408-0042,4,18,3,Done,Full,2024-08-01,,missing,,16000.0,1600,,,,not reported,False,10.0,True,True,True,True,False,False,False,,
+R0267,Ba-2408-0043,1,18,3,Done,Full,2024-08-01,,missing,,24000.0,2400,,,,not reported,False,10.0,True,True,True,True,False,False,False,,
+R0268,Kh-2409-0001,5,12,6,Done,Full,2024-09-13,2024-10-13,as reported,30.0,1669.7,,,,,not reported,False,,True,False,True,True,True,False,False,,
+R0269,Ba-2409-0002,1,12,7,Done,Full,2024-09-13,2024-10-13,as reported,30.0,1669.66,,,,,not reported,False,,True,False,True,True,True,False,False,,
+R0270,Ea-2409-0003,2,12,7,Done,Full,2024-09-13,2024-10-13,as reported,30.0,1669.66,,,,,not reported,False,,True,False,True,True,True,False,False,,
+R0271,Ja-2409-0004,3,12,7,Done,Full,2024-09-13,2024-10-13,as reported,30.0,1669.66,,,,,not reported,False,,True,False,True,True,True,False,False,,
+R0272,Ka-2409-0005,4,12,7,Done,Full,2024-09-13,2024-10-13,as reported,30.0,1669.66,,,,,not reported,False,,True,False,True,True,True,False,False,,
+R0273,Om-2409-0006,7,12,7,Done,Full,2024-09-13,2024-10-13,as reported,30.0,1669.66,,,,,not reported,False,,True,False,True,True,True,False,False,,
+R0274,Om-2409-0007,6,12,7,Done,Full,2024-09-13,2024-10-13,as reported,30.0,1669.66,,,,,not reported,False,,True,False,True,True,True,False,False,,
+R0275,Om-2410-0001,6,9,6,Done,Full,2024-10-13,2024-12-13,as reported,61.0,30000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0276,Ea-2410-0002,2,9,1,Done,Full,2024-10-13,2024-12-13,as reported,61.0,30000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0277,Ka-2410-0003,4,9,3,Done,Full,2024-10-13,2024-12-13,as reported,61.0,30000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0278,Kh-2410-0004,5,9,2,Done,Full,2024-10-13,2024-12-13,as reported,61.0,30000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0279,Ja-2410-0005,3,9,6,Done,Full,2024-10-13,2024-12-13,as reported,61.0,30000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0280,Om-2410-0006,7,9,2,Done,Full,2024-10-13,2024-12-13,as reported,61.0,30000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0281,Om-2410-0007,6,10,3,Done,Financial only,2024-10-17,2024-11-30,as reported,44.0,5200.0,,,,,not reported,False,,True,False,True,False,False,False,False,,
+R0282,Om-2410-0008,6,10,3,Ongoing,Not submitted,2024-10-17,2024-11-30,as reported,44.0,5200.0,,,,,not reported,False,,True,False,False,False,False,False,False,,
+R0283,Om-2410-0009,6,10,3,Done,Full,2024-10-17,2024-11-30,as reported,44.0,5200.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0284,Om-2410-0010,6,10,5,Done,Full,2024-10-17,2024-11-30,as reported,44.0,5200.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0285,Om-2409-0011,6,10,4,Done,Full,2024-09-30,2024-11-30,as reported,61.0,5200.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0286,Om-2409-0012,6,10,4,Done,Full,2024-09-30,2024-11-30,as reported,61.0,5200.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0287,Om-2410-0013,6,10,4,Done,Full,2024-10-10,2024-11-30,as reported,51.0,5200.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0288,Om-2410-0014,6,10,4,Done,Full,2024-10-17,2024-11-30,as reported,44.0,5200.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0289,Om-2410-0015,6,10,3,Done,Full,2024-10-19,2024-11-30,as reported,42.0,5200.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0290,Om-2410-0016,6,10,3,Done,Full,2024-10-19,2024-11-30,as reported,42.0,5200.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0291,Ja-2410-0017,3,10,3,Done,Full,2024-10-19,2024-11-30,as reported,42.0,4333.33,,,,,not reported,False,,True,False,True,True,True,False,False,,
+R0292,Ja-2410-0018,3,10,3,Done,Full,2024-10-19,2024-11-30,as reported,42.0,4333.33,,,,,not reported,False,,True,False,True,True,True,False,False,,
+R0293,Ja-2410-0019,3,10,3,Done,Full,2024-10-19,2024-11-30,as reported,42.0,4333.33,,,,,not reported,False,,True,False,True,True,True,False,False,,
+R0294,Ja-2410-0020,3,10,3,Done,Full,2024-10-19,2024-11-30,as reported,42.0,4333.33,,,,,not reported,False,,True,False,True,True,True,False,False,,
+R0295,Ja-2410-0021,3,10,3,Done,Full,2024-10-19,2024-11-30,as reported,42.0,4333.33,,,,,not reported,False,,True,False,True,True,True,False,False,,
+R0296,Ja-2410-0022,3,10,3,Done,Full,2024-10-19,2024-11-30,as reported,42.0,4333.33,,,,,not reported,False,,True,False,True,True,True,False,False,,
+R0297,Ja-2410-0023,3,10,3,Done,Full,2024-10-19,2024-11-30,as reported,42.0,4333.33,,,,,not reported,False,,True,False,True,True,True,False,False,,
+R0298,Ja-2410-0024,3,10,3,Done,Full,2024-10-19,2024-11-30,as reported,42.0,4333.33,,,,,not reported,False,,True,False,True,True,True,False,False,,
+R0299,Ja-2410-0025,3,10,3,Done,Full,2024-10-19,2024-11-30,as reported,42.0,4333.33,,,,,not reported,False,,True,False,True,True,True,False,False,,
+R0300,Ja-2410-0026,3,10,3,Done,Full,2024-10-19,2024-11-30,as reported,42.0,4333.33,,,,,not reported,False,,True,False,True,True,True,False,False,,
+R0301,Ja-2410-0027,3,10,3,Done,Full,2024-10-19,2024-11-30,as reported,42.0,4333.33,,,,,not reported,False,,True,False,True,True,True,False,False,,
+R0302,Ja-2410-0028,3,10,3,Done,Full,2024-10-19,2024-11-30,as reported,42.0,4333.33,,,,,not reported,False,,True,False,True,True,True,False,False,,
+R0303,Kh-2409-0029,5,12,2,Done,Full,2024-09-19,2024-11-15,as reported,57.0,6000.0,1840,,,,not reported,False,3.26,True,True,True,True,False,False,False,,
+R0304,Kh-2409-0030,5,12,2,Done,Full,2024-09-19,2024-11-15,as reported,57.0,10000.0,7847,,,,not reported,False,1.27,True,True,True,True,False,False,False,,
+R0305,Kh-2409-0031,5,12,2,Done,Full,2024-09-19,2024-11-15,as reported,57.0,500.0,10,,,,not reported,False,50.0,True,True,True,True,False,False,False,,
+R0306,Kh-2409-0032,5,12,2,Done,Full,2024-09-19,2024-11-15,as reported,57.0,4000.0,500,,,,not reported,False,8.0,True,True,True,True,False,False,False,,
+R0307,Kh-2409-0033,5,12,2,Done,Full,2024-09-19,2024-11-15,as reported,57.0,3000.0,4000,,,,not reported,False,0.75,True,True,True,True,False,False,False,,
+R0308,Kh-2409-0035,5,12,2,Done,Full,2024-09-19,2024-11-15,as reported,57.0,5000.0,3600,,,,not reported,False,1.39,True,True,True,True,False,False,False,,
+R0309,Kh-2409-0036,5,12,2,Done,Full,2024-09-19,2024-11-15,as reported,57.0,5700.0,5000,,,,not reported,False,1.14,True,True,True,True,False,False,False,,
+R0310,Kh-2409-0037,5,12,2,Done,Full,2024-09-19,2024-11-15,as reported,57.0,4000.0,225,,,,not reported,False,17.78,True,True,True,True,False,False,False,,
+R0311,Kh-2409-0038,5,12,2,Ongoing,Not submitted,2024-09-19,2024-11-15,as reported,57.0,1800.0,250,,,,not reported,False,7.2,True,True,False,False,False,False,False,,
+R0312,Kh-2409-0041,5,12,2,Done,Full,2024-09-19,2024-11-15,as reported,57.0,3320.0,3000,,,,not reported,False,1.11,True,True,True,True,False,False,False,,
+R0313,Kh-2409-0042,5,12,2,Done,Full,2024-09-19,2024-11-15,as reported,57.0,2500.0,550,,,,not reported,False,4.55,True,True,True,True,False,False,False,,
+R0314,Kh-2409-0043,5,12,2,Done,Full,2024-09-19,2024-11-15,as reported,57.0,1000.0,15,,,,not reported,False,66.67,True,True,True,True,False,False,False,,
+R0315,Kh-2409-0044,5,12,2,Done,Full,2024-09-19,2024-11-15,as reported,57.0,2500.0,270,,,,not reported,False,9.26,True,True,True,True,False,False,False,,
+R0316,Kh-2409-0045,5,12,2,Done,Full,2024-09-19,2024-11-15,as reported,57.0,814.0,1,,,,not reported,False,814.0,True,True,True,True,False,False,False,,
+R0317,Kh-2409-0046,5,12,2,Ongoing,Not submitted,2024-09-19,2024-11-15,as reported,57.0,6000.0,4500,,,,not reported,False,1.33,True,True,False,False,False,False,False,,
+R0318,Kh-2409-0047,5,12,2,Done,Full,2024-09-19,2024-11-15,as reported,57.0,660.0,130,,,,not reported,False,5.08,True,True,True,True,False,False,False,,
+R0319,Ea-2409-0048,2,12,3,Done,Full,2024-09-19,2024-11-15,as reported,57.0,4800.0,4012,,,,not reported,False,1.2,True,True,True,True,False,False,False,"In light of the spread of fevers, diarrhea and other epidemics and the severe shortage of medicines of various types, this project aims to provide the necessary medical support for cases by providing diagnostic aids and the necessary treatment for cases, monthly treatments for those with chronic diseases, and providing the necessary aids and treatments for emergency medical cases by providing them through health centers, all in an effort to improve health care in the community, reduce the impact of epidemics and promote public health. Providing miscellaneous items for volunteers",
+R0320,Ea-2409-0049,2,12,3,Done,Full,2024-09-19,2024-11-15,as reported,57.0,3200.0,1508,,,,not reported,False,2.12,True,True,True,True,False,False,False,Providing food supplies to operate the local shared kitchens. Providing Incentives for volunteers.,
+R0321,Ea-2409-0050,2,12,3,Done,Full,2024-09-19,2024-11-15,as reported,57.0,4800.0,3408,,,,not reported,False,1.41,True,True,True,True,False,False,False,Providing food supplies to operate the local shared kitchens. Providing Incentives for volunteers.,
+R0322,Ea-2409-0051,2,12,3,Done,Full,2024-09-19,2024-11-15,as reported,57.0,4800.0,3008,,,,not reported,False,1.6,True,True,True,True,False,False,False,Providing food supplies to operate the local shared kitchens. Providing Incentives for volunteers.,
+R0323,Ea-2409-0052,2,12,3,Done,Full,2024-09-19,2024-11-15,as reported,57.0,4800.0,1210,,,,not reported,False,3.97,True,True,True,True,False,False,False,Contributing to providing drinking water to the citizens of East Nile Locality,
+R0324,Ea-2409-0053,2,12,4,Done,Full,2024-09-19,2024-11-15,as reported,57.0,5375.0,1500,,,,not reported,False,3.58,True,True,True,True,False,False,False,Contributing to providing drinking water to the citizens of East Nile Locality,
+R0325,Ea-2409-0054,2,12,4,Done,Full,2024-09-19,2024-11-15,as reported,57.0,5280.0,2012,,,,not reported,False,2.62,True,True,True,True,False,False,False,"In light of the spread of fevers, diarrhea and other epidemics and the severe shortage of medicines of various types, this project aims to provide the necessary medical support for cases by providing diagnostic aids and the necessary treatment for cases, monthly treatments for those with chronic diseases, and providing the necessary aids and treatments for emergency medical cases by providing them through neighborhood pharmacies and field clinics (health days), all in an effort to improve health care in the community and reduce the impact of epidemics and promote public health",
+R0326,Ea-2409-0055,2,12,4,Done,Full,2024-09-19,2024-11-15,as reported,57.0,5280.0,3358,,,,not reported,False,1.57,True,True,True,True,False,False,False,"In light of the spread of fevers, diarrhea and other epidemics and the severe shortage of medicines of various types, this project aims to provide the necessary medical support for cases by providing diagnostic aids and the necessary treatment for cases, monthly treatments for those with chronic diseases, and providing the necessary aids and treatments for emergency medical cases by providing them through health centers, all in an effort to improve health care in the community, reduce the impact of epidemics and promote public health. Providing miscellaneous items for volunteers",
+R0327,Ea-2409-0059,2,12,7,Ongoing,Not submitted,2024-09-30,2024-11-30,as reported,61.0,,,,,,not reported,False,,False,False,False,False,False,False,False,"Providing volunteers with miscellaneous items to facilitate communication and movement. In addition to providing the necessary support for emergency health referrals and miscellaneous medical cases, all in an effort to improve health care in the community, reduce the impact of epidemics, and promote public health. Providing stipends to volunteers in the locality.",
+R0328,Ba-2410-0060,1,3,2,Done,Full,2024-10-10,2024-11-10,as reported,31.0,4000.0,3120,,,,not reported,False,1.28,True,True,True,True,False,False,False,"1\سيتم تغطية حوجات طارئة وعلاجات شهرية: حيث سيتم يتم من خلالها تغطية الحوجات الطارئة الناتجة عن الإصابات أو
+العمليات المستعجلة.
+2\تغطية جلسات دعم نفسي: يتم من خلالها توفير جلسات دعم نفسي فردية للمواطني بحري وجماعية لمتطوعي الغرفة.
+3\مولد لمركز صحي الشعبية: توفير مولد للمركز الصحي لعمل المعمل والعنابر وذلك نظرا لالنقطاع المتواصل للتيار الكهربائي.
+4\حوافز متطوعين: دعم متطوعين المراكز الصحية.",
+R0329,Ba-2410-0061,1,3,4,Done,Full,2024-10-10,2024-11-10,as reported,30.0,4000.0,4600,30,72,7,inconsistent,False,0.87,True,True,True,True,False,True,False,سيتم تغطية  5 صيدليات أحياء في الحلفايا – المزاد جنوب – الدناقلة شمال – حلة خوجلي – الديوم و ذلك بشراء الأدوية للأمراض المزمنة والأدوية المنقذة للحياة.,
+R0330,Ba-2410-0062,1,3,4,Done,Full,2024-10-10,2024-12-21,as reported,41.0,4000.0,5250,2136,1539,1073,inconsistent,False,0.76,True,True,True,True,False,True,False,سيتم تغطية  5 صيدليات أحياء في الدروشاب – نبتة ودردوق-المزاد شمال- شمبات الأراضي – شمبات الحلة و ذلك بشراء الأدوية للأمراض المزمنة والأدوية المنقذة للحياة.,
+R0331,Ba-2410-0063,1,3,4,Done,Full,2024-10-10,2024-12-26,as reported,45.0,5000.0,7250,,,,not reported,False,0.69,True,True,True,True,False,True,False,تشغيل المركز الصحي في القري المتحدة حيث ستقوم الغرفة بتغطية المراكز الصحية بشراء الأدوية وبعض مستلزمات المعمل لمدة شهرونصف.,
+R0332,Ba-2410-0064,1,3,4,Done,Full,2024-10-10,2024-11-15,as reported,33.0,2000.0,3400,1200,1300,1000,inconsistent,False,0.59,True,True,True,True,False,True,False,تشغيل المركز الصحي بحي السامراب حيث ستقوم الغرفة بتغطية المراكز الصحية بشراء الأدوية وبعض مستلزمات المعمل لمدة شهر ونصف .,سهولة تلقي العالج وتقلص االزمات الصحية بالمنطقة لتوفر االدوية والعالجات الالزمة.
+R0333,Ba-2410-0065,1,3,4,Done,Full,2024-10-10,2024-11-17,as reported,36.0,5000.0,6000,1800,2400,1470,inconsistent,False,0.83,True,True,True,True,False,True,False,تشغيل المركز الصحي بحي العذبة حيث ستقوم الغرفة بتغطية المراكز الصحية بشراء الأدوية وبعض مستلزمات المعمل لمدة شهر ونصف.,"شراء أدوية أمراض مزمنة وادوية طوارئ للمركز
+
+الصحي
+
+السامراب 15/11/2024 17/11/2024 3000 600
+
+تم شراء أدوية ودربات لصالح مركز صحي
+السامراب
+
+السامراب 18/11/2024 19/10/2024 3000 600"
+R0334,Ba-2410-0066,1,3,4,Done,Full,2024-10-10,2024-11-10,as reported,33.0,4000.0,4330,,,,not reported,False,0.92,True,True,True,True,False,False,False,تشغيل المركز الصحي في الشعبية حيث ستقوم الغرفة بتغطية المراكز الصحية بشراء الأدوية وبعض مستلزمات المعمل لمدة شهر ونصف .,
+R0335,Ba-2410-0067,1,3,4,Done,Full,2024-10-08,2024-11-08,as reported,31.0,4000.0,1870,,,,not reported,False,2.14,True,True,True,True,False,True,False,"1\تغطية حوجات طارئة وعلاجات شهرية: يتم من خاللها تغطية الحوجات الطارئة الناتجة عن الإصابات أو العمليات المستعجلة.
+2\حوافز متطوعين: دعم متطوعين مركز صحي القرى المتحدة و متطوعين الغرفة.
+3\دعم تقني: موقع الكتروني وايميلات.",
+R0336,Ba-2410-0068,1,3,5,Done,Full,2024-10-08,2024-11-08,as reported,30.0,5000.0,83,52,9,22,consistent (adults + under-18 = total),False,60.24,True,True,True,True,False,True,False,"إجلاء العائلات المقيمة في مناطق الاشتباكات, حيث إنهم يواجهون تهديدا مباشرا لحياتهم. و ينصب التركيز الأساسي على ضمان أن الأفراد - خاصة الفئات الضعيفة مثل الأطفال والنساء وكبار السن -
+يتم نقلهم بأمان إلى مناطق آمنة.",
+R0337,Ba-2410-0069,1,3,5,Done,Full,2024-10-08,2024-11-08,as reported,30.0,6000.0,55,,,,not reported,False,109.09,True,True,True,True,False,True,True,"إجلاء العائلات المقيمة في مناطق الاشتباكات, حيث إنهم يواجهون تهديدا مباشرا لحياتهم. و ينصب التركيز الأساسي على ضمان أن الأفراد - خاصة الفئات الضعيفة مثل الأطفال والنساء وكبار السن -
+يتم نقلهم بأمان إلى مناطق آمنة.",
+R0338,Ba-2410-0070,1,3,5,Done,Full,2024-10-08,2024-11-08,as reported,30.0,5000.0,50,,,,not reported,False,100.0,True,True,True,True,False,True,True,"إجلاء العائلات المقيمة في مناطق الاشتباكات, حيث إنهم يواجهون تهديدا مباشرا لحياتهم. و ينصب التركيز الأساسي على ضمان أن الأفراد - خاصة الفئات الضعيفة مثل الأطفال والنساء وكبار السن -
+يتم نقلهم بأمان إلى مناطق آمنة.",
+R0339,Ba-2410-0071,1,3,8,Done,Full,2024-10-08,2024-11-08,as reported,31.0,5200.0,17500,,,,not reported,False,0.3,True,True,True,True,False,False,False,"مجابهة الأزمة الصحية الناتجة من التلوث البيئي لمصادر المياه والآبار وانتشار البعوض والذباب المسبب للأمراض وذلك ب:
+1\توفير الناموسيات للوقاية من البعوض بعدد 500 ناموسية.
+2\توفير وقود لتشغيل آبار للحصول على مياه الشرب بعدد 84 جركانة.",
+R0340,Ba-2410-0069,1,3,8,Done,Full,2024-10-08,2024-12-09,as reported,31.0,5000.0,2500,,,,not reported,False,2.0,True,True,True,True,False,False,True,"مجابهة الأزمة الصحية الناتجة من التلوث البيئي لمصادر المياه والآبار وانتشار البعوض والذباب المسبب لألمراض وذلك ب:
+1\توفير الناموسيات للوقاية من البعوض بعدد 2500 ناموسية.",
+R0341,Ba-2410-0070,1,3,8,Done,Full,2024-10-08,2024-12-09,as reported,31.0,5800.0,7500,19520,8638,2572,inconsistent,False,0.77,True,True,True,True,False,True,True,"مجابهة الأزمة الصحية الناتجة من التلوث البيئي لمصادر المياه والآبار وانتشار البعوض والذباب المسبب لألمراض وذلك ب:
+1\عمل حملات اصحاح بيئي عبر رش المناطق بالمبيدات لمكافحة البعوض ونواقل الأمراض في 3 مناطق.
+2\دعم المتطوعين بالمراكز الصحية بعدد 20 متطوع.",
+R0342,Om-2410-0071,7,4,8,Done,Full,2024-10-25,2024-11-26,as reported,32.0,3600.0,5000,,,,not reported,False,0.72,True,True,True,True,False,False,False,,
+R0343,Om-2410-0072,7,4,3,Done,Full,2024-10-25,2024-11-26,as reported,32.0,,,,,,not reported,False,,False,False,True,True,False,False,False,,
+R0344,Om-2410-0073,7,4,3,Done,Full,2024-10-25,2024-11-26,as reported,32.0,,,,,,not reported,False,,False,False,True,True,False,False,False,,
+R0345,Om-2410-0074,7,4,3,Done,Full,2024-10-25,2024-11-26,as reported,32.0,,,,,,not reported,False,,False,False,True,True,False,False,False,,
+R0346,Om-2410-0075,7,4,3,Done,Full,2024-10-25,2024-11-26,as reported,32.0,,,,,,not reported,False,,False,False,True,True,False,False,False,,
+R0347,Om-2410-0076,7,4,3,Done,Full,2024-10-26,2024-11-26,as reported,31.0,,,,,,not reported,False,,False,False,True,True,False,False,False,,
+R0348,Om-2410-0077,7,4,3,Done,Full,2024-10-26,2024-11-26,as reported,31.0,,,,,,not reported,False,,False,False,True,True,False,False,False,,
+R0349,Om-2410-0078,7,4,5,Done,Full,2024-10-26,2024-11-26,as reported,31.0,,,,,,not reported,False,,False,False,True,True,False,False,False,,
+R0350,Om-2410-0079,7,4,4,Done,Full,2024-10-26,2024-11-26,as reported,31.0,,,,,,not reported,False,,False,False,True,True,False,False,False,,
+R0351,Om-2410-0080,7,4,4,Done,Full,2024-10-26,2024-11-26,as reported,31.0,,,,,,not reported,False,,False,False,True,True,False,False,False,,
+R0352,Ka-9912-0081,4,4,4,Done,Narrative only,,,missing,,,,,,,not reported,False,,False,False,True,False,False,False,False,,
+R0353,Ka-9912-0082,4,4,4,Done,Narrative only,,,missing,,,,,,,not reported,False,,False,False,True,False,False,False,False,,
+R0354,Ka-9912-0083,4,4,4,Done,Narrative only,,,missing,,,,,,,not reported,False,,False,False,True,False,False,False,False,,
+R0355,Ka-9912-0084,4,4,4,Done,Narrative only,,,missing,,,,,,,not reported,False,,False,False,True,False,False,False,False,,
+R0356,Ka-9912-0085,4,4,4,Done,Narrative only,,,missing,,,,,,,not reported,False,,False,False,True,False,False,False,False,,
+R0357,Ka-9912-0086,4,4,4,Done,Narrative only,,,missing,,,,,,,not reported,False,,False,False,True,False,False,False,False,,
+R0358,Ka-9912-0087,4,4,4,Done,Narrative only,,,missing,,,,,,,not reported,False,,False,False,True,False,False,False,False,,
+R0359,Kh-2409-0088,5,7,2,Ongoing,Not submitted,2024-09-13,2024-10-13,as reported,30.0,32000.0,,,,,not reported,False,,True,False,False,False,False,False,False,,
+R0360,Ba-2409-0089,1,7,2,Ongoing,Not submitted,2024-09-13,2024-10-13,as reported,30.0,32000.0,,,,,not reported,False,,True,False,False,False,False,False,False,,
+R0361,Ea-2409-0090,2,7,2,Ongoing,Not submitted,2024-09-13,2024-10-13,as reported,30.0,32000.0,,,,,not reported,False,,True,False,False,False,False,False,False,,
+R0362,Ja-2409-0091,3,7,2,Ongoing,Not submitted,2024-09-13,2024-10-13,as reported,30.0,32000.0,,,,,not reported,False,,True,False,False,False,False,False,False,,
+R0363,Ka-2409-0092,4,7,2,Ongoing,Not submitted,2024-09-13,2024-10-13,as reported,30.0,32000.0,,,,,not reported,False,,True,False,False,False,False,False,False,,
+R0364,Om-2409-0093,7,7,2,Ongoing,Not submitted,2024-09-13,2024-10-13,as reported,30.0,32000.0,,,,,not reported,False,,True,False,False,False,False,False,False,,
+R0365,Om-2409-0094,6,7,2,Ongoing,Not submitted,2024-09-13,2024-10-13,as reported,30.0,32000.0,,,,,not reported,False,,True,False,False,False,False,False,False,,
+R0366,Om-2411-0001,6,1,3,Done,Full,2024-11-15,2024-11-30,as reported,15.0,15000.0,,,,,not reported,False,,True,False,True,True,False,False,True,,
+R0367,Ea-2411-0002,2,1,3,Done,Full,2024-11-30,2024-12-15,as reported,15.0,15000.0,,,,,not reported,False,,True,False,True,True,False,False,False,,
+R0368,Om-2411-0001,7,3,3,Ongoing,Not submitted,2024-11-10,2024-12-09,as reported,29.0,33200.0,,,,,not reported,False,,True,False,False,False,False,True,True,,

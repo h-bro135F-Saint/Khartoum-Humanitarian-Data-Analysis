@@ -1,0 +1,9 @@
+﻿locality_id,locality,locality_type,latitude,longitude,display_name
+1,Bahri,Locality,15.64,32.55,Bahri
+2,East Nile,Locality,15.58,32.72,East Nile
+3,Jabel Awlia,Locality,15.24,32.5,Jabel Awlia
+4,Karari,Locality,15.76,32.45,Karari
+5,Khartoum,Locality,15.55,32.53,Khartoum
+6,Ombada,Locality,15.62,32.37,Ombada
+7,Omdurman,Locality,15.65,32.48,Omdurman
+8,Workgroups,Statewide,,,Workgroups (statewide)

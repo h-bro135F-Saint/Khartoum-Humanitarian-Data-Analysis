@@ -1,0 +1,233 @@
+// =====================================================================
+// Khartoum State Humanitarian Response 2023-2024: Power BI DAX measures
+// ---------------------------------------------------------------------
+// HOW TO ADD: Home > Enter data > name the table _Measures > Load.
+// Then select _Measures > New measure, paste ONE measure at a time
+// (everything from the name to the blank line), and set the format shown.
+// Delete the default "Column1" afterwards; _Measures becomes a measure table.
+//
+// Model this file assumes (see PowerBI_Build_Guide.md):
+//   fact_responses[locality_id]     *->1 dim_locality[locality_id]
+//   fact_responses[partner_id]      *->1 dim_partner[partner_id]
+//   fact_responses[service_type_id] *->1 dim_service_type[service_type_id]
+//   fact_responses[status]          *->1 dim_status[status]
+//   fact_responses[start_date]      *->1 dim_date[date]          (active)
+//   fact_sector_budget[response_key] *->1 fact_responses[response_key]
+//
+// Rules carried from Phases 2-4:
+//   * Blank stays blank: averages and rates ignore missing values, never treat them as 0.
+//   * One row = one activity (response); funding is summed once per activity.
+//   * Male / Female = adults only; children are in Under-18.
+// =====================================================================
+
+
+// ============ 1. Activities ============
+
+Total Activities = COUNTROWS ( fact_responses )
+// Format: Whole number, thousands separator.  Expected (no filters): 368
+
+Completed Activities =
+CALCULATE ( [Total Activities], fact_responses[status] = "Done" )
+// Expected: 340
+
+Open Activities =
+CALCULATE ( [Total Activities], fact_responses[status] <> "Done" )
+// Ongoing + Waiting + Stuck. Expected: 28
+
+Activity Completion Rate =
+DIVIDE ( [Completed Activities], [Total Activities] )
+// Format: Percentage, 1 decimal.  Expected: 92.4%
+
+Active Partners = DISTINCTCOUNT ( fact_responses[partner_id] )
+// Expected: 18
+
+Localities Reached = DISTINCTCOUNT ( fact_responses[locality_id] )
+// Expected: 8 (7 localities + statewide Workgroups)
+
+Full Report Rate =
+DIVIDE (
+    CALCULATE ( [Total Activities], fact_responses[report_status] = "Full" ),
+    [Total Activities]
+)
+// Format: Percentage, 1 decimal.  Expected: 77.7%
+
+Activities 2023 = CALCULATE ( [Total Activities], dim_date[year] = 2023 )
+// Expected: 64
+
+Activities 2024 = CALCULATE ( [Total Activities], dim_date[year] = 2024 )
+// Expected: 293  (11 activities have no start date, so 64 + 293 = 357, not 368)
+
+Activities Growth 2023 to 2024 =
+DIVIDE ( [Activities 2024], [Activities 2023] )
+// Format: 0.0"x".  Expected: 4.6x
+
+
+// ============ 2. Funding (USD) ============
+
+Total Funding = SUM ( fact_responses[total_cost_usd] )
+// Format: Currency $, 0 decimals (cards: display units Millions, 2 decimals).  Expected: $3,299,265
+
+Activities with Cost =
+CALCULATE ( [Total Activities], NOT ISBLANK ( fact_responses[total_cost_usd] ) )
+// Expected: 346 (22 activities have no recorded cost)
+
+Avg Funding per Activity =
+DIVIDE ( [Total Funding], [Activities with Cost] )
+// Average over activities WITH a cost only. Format: $ 0 decimals.  Expected: $9,535
+
+Median Grant = MEDIAN ( fact_responses[total_cost_usd] )
+// MEDIAN ignores blanks. Expected: $5,200
+
+Funding 2023 = CALCULATE ( [Total Funding], dim_date[year] = 2023 )
+// Expected: $517,742
+
+Funding 2024 = CALCULATE ( [Total Funding], dim_date[year] = 2024 )
+// Expected: $2,745,123
+
+Funding Growth 2023 to 2024 = DIVIDE ( [Funding 2024], [Funding 2023] )
+// Format: 0.0"x".  Expected: 5.3x
+
+% of Funding =
+DIVIDE ( [Total Funding], CALCULATE ( [Total Funding], ALLSELECTED () ) )
+// Share of whatever is selected in the slicers. Format: Percentage, 1 decimal.
+
+% of Activities =
+DIVIDE ( [Total Activities], CALCULATE ( [Total Activities], ALLSELECTED () ) )
+
+Open Funding =
+CALCULATE ( [Total Funding], fact_responses[status] <> "Done" )
+// Money tied to activities that are not finished. Expected: $345,625
+
+Funding Running Total =
+CALCULATE (
+    [Total Funding],
+    FILTER ( ALLSELECTED ( dim_date ), dim_date[date] <= MAX ( dim_date[date] ) )
+)
+// Use on a line chart with dim_date[year_month_label] on the axis.
+
+Funding 3-Month Avg =
+VAR _end = MAX ( dim_date[date] )
+VAR _start = EOMONTH ( _end, -3 ) + 1
+RETURN
+    DIVIDE (
+        CALCULATE ( [Total Funding], DATESBETWEEN ( dim_date[date], _start, EOMONTH ( _end, 0 ) ) ),
+        3
+    )
+// Rolling 3-month average of monthly funding (current month + 2 before).
+
+Avg Funding per Locality =
+AVERAGEX (
+    CALCULATETABLE ( VALUES ( dim_locality[locality] ), dim_locality[locality_type] = "Locality" ),
+    [Total Funding]
+)
+// Average over the 7 localities (statewide Workgroups excluded). Expected: $469,518
+
+Partner Funding Rank =
+IF (
+    HASONEVALUE ( dim_partner[partner] ),
+    RANKX ( ALLSELECTED ( dim_partner[partner] ), [Total Funding], , DESC, DENSE )
+)
+
+Partner Cumulative Share =
+VAR _cur = [Total Funding]
+VAR _cum =
+    SUMX (
+        FILTER ( ALLSELECTED ( dim_partner[partner] ), [Total Funding] >= _cur ),
+        [Total Funding]
+    )
+RETURN
+    DIVIDE ( _cum, CALCULATE ( [Total Funding], ALLSELECTED ( dim_partner[partner] ) ) )
+// Pareto line: IRC 28.2%, NRC 46.3%, Loc Hub 61.2% ... CRS 80.4%
+
+Sector Budget = SUM ( fact_sector_budget[amount_usd] )
+// Budget lines inside the 202 itemised budgets. Expected: $1,675,700
+
+
+// ============ 3. Beneficiaries ============
+
+Total Beneficiaries = SUM ( fact_responses[beneficiaries] )
+// As reported. Format: Whole number (cards: Millions, 2 decimals).  Expected: 1,159,576
+
+Beneficiaries excl. Extreme Counts =
+CALCULATE ( [Total Beneficiaries], fact_responses[beneficiary_outlier] = FALSE () )
+// Drops the 11 counts flagged as extreme in Phase 2. Expected: 650,856
+
+Activities Reporting Beneficiaries =
+CALCULATE ( [Total Activities], NOT ISBLANK ( fact_responses[beneficiaries] ) )
+// Expected: 177
+
+Beneficiary Reporting Rate =
+DIVIDE ( [Activities Reporting Beneficiaries], [Total Activities] )
+// Format: Percentage, 0 decimals.  Expected: 48%
+
+Cost per Beneficiary =
+VAR _rows =
+    FILTER (
+        fact_responses,
+        NOT ISBLANK ( fact_responses[total_cost_usd] )
+            && NOT ISBLANK ( fact_responses[beneficiaries] )
+            && fact_responses[beneficiary_outlier] = FALSE ()
+    )
+RETURN
+    DIVIDE ( SUMX ( _rows, fact_responses[total_cost_usd] ), SUMX ( _rows, fact_responses[beneficiaries] ) )
+// Only activities that report BOTH cost and beneficiaries, extremes excluded. Format: $ 2 decimals.  Expected: $1.63
+
+// ---- Gender and age (only 23 activities report any split) ----
+Male Beneficiaries (Adults) = SUM ( fact_responses[beneficiaries_male] )
+// All reported values. Expected: 67,965
+
+Female Beneficiaries (Adults) = SUM ( fact_responses[beneficiaries_female] )
+// Expected: 34,713
+
+Under-18 Beneficiaries = SUM ( fact_responses[beneficiaries_under18] )
+// Expected: 27,772
+
+Activities with Gender Split =
+CALCULATE ( [Total Activities], NOT ISBLANK ( fact_responses[beneficiaries_male] ) )
+// Expected: 23
+
+// The reliable split: only the 17 activities where men + women + under-18 = total.
+Adult Men (Consistent Split) =
+CALCULATE ( [Male Beneficiaries (Adults)],
+    fact_responses[gender_split_status] = "consistent (adults + under-18 = total)" )
+// Expected: 17,404
+
+Adult Women (Consistent Split) =
+CALCULATE ( [Female Beneficiaries (Adults)],
+    fact_responses[gender_split_status] = "consistent (adults + under-18 = total)" )
+// Expected: 20,764
+
+Children (Consistent Split) =
+CALCULATE ( [Under-18 Beneficiaries],
+    fact_responses[gender_split_status] = "consistent (adults + under-18 = total)" )
+// Expected: 21,650
+
+Consistent Split Total =
+[Adult Men (Consistent Split)] + [Adult Women (Consistent Split)] + [Children (Consistent Split)]
+// Expected: 59,818
+
+% Adult Men = DIVIDE ( [Adult Men (Consistent Split)], [Consistent Split Total] )      // 29.1%
+% Adult Women = DIVIDE ( [Adult Women (Consistent Split)], [Consistent Split Total] )  // 34.7%
+% Children = DIVIDE ( [Children (Consistent Split)], [Consistent Split Total] )        // 36.2%
+
+Female to Male Ratio (Adults) =
+DIVIDE ( [Adult Women (Consistent Split)], [Adult Men (Consistent Split)] )
+// Format: 0.00.  Expected: 1.19 women per man
+
+
+// ============ 4. Labels for titles and cards ============
+
+Data Coverage Note =
+"Beneficiaries reported for " & FORMAT ( [Beneficiary Reporting Rate], "0%" )
+    & " of activities (" & FORMAT ( [Activities Reporting Beneficiaries], "#,0" ) & " of "
+    & FORMAT ( [Total Activities], "#,0" ) & ")"
+
+Gender Coverage Note =
+"Gender/age split reported consistently for " & FORMAT ( CALCULATE ( [Total Activities],
+    fact_responses[gender_split_status] = "consistent (adults + under-18 = total)" ), "0" )
+    & " activities only. Male/Female = adults."
+
+Selected Period =
+VAR _min = MIN ( dim_date[date] )
+VAR _max = MAX ( dim_date[date] )
+RETURN FORMAT ( _min, "mmm yyyy" ) & " to " & FORMAT ( _max, "mmm yyyy" )
