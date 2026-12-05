@@ -10,8 +10,8 @@ Portfolio project analysing 2023–2024 humanitarian response activities in Khar
 | 3. Exploratory Data Analysis | `Python/03_Exploratory_Data_Analysis.ipynb`, `Reports/EDA_Summary_Tables.xlsx`, `Images/Phase3/` | Done, validated |
 | 4. SQL Analysis | `SQL/SQL_Analysis.sql` (PostgreSQL), `SQL/SQL_Analysis_Results.md`, setup in `SQL/README.md` | Done, validated |
 | 5. Power BI Dashboard | `PowerBI/` model data, DAX, theme, build guide, `Dashboard_Validation.xlsx`; `Humanitarian_Dashboard.pbix` built in Power BI Desktop | Materials done and validated; .pbix to build |
-| 6. Advanced Analysis | `Python/04_Advanced_Analysis.ipynb` | Next |
-| 7. Final Report | `Reports/Final_Analysis_Report.pdf` | |
+| 6. Advanced Analysis | `Python/04_Advanced_Analysis.ipynb`, `Reports/Advanced_Analysis_Tables.xlsx`, `Images/Phase6/` | Done, validated |
+| 7. Final Report | `Reports/Final_Analysis_Report.pdf` | Next |
 
 ## Setup (Windows + VS Code)
 ```powershell
@@ -55,4 +55,12 @@ Open the folder in VS Code, install the **Python** and **Jupyter** extensions, o
 - `PowerBI/Dashboard_Validation.xlsx` gives the expected value of every visual, with and without slicers.
 - Page previews with the real numbers: `Images/Dashboard_Screenshots/Preview_Page*.png`.
 - The beneficiary page uses the 17 activities with a consistent gender/age split (adult men 17,404, adult women 20,764, children 21,650); all-reported sums are shown as context because one male-only count and 5 inconsistent rows distort them.
+
+## Phase 6 key findings (advanced analysis)
+- **Karari has the lowest recorded assistance** (composite index 0.70 vs Khartoum 0.95), with Ombada second; the gap is mostly recorded beneficiaries and reporting, not funding.
+- Funding and reported beneficiaries are only loosely linked (Spearman 0.43) and not at all for Food Security (0.02), pointing to inconsistent beneficiary counting.
+- **$1.63 per recorded beneficiary** overall (bootstrap 95% interval $1.37 to $1.94); WASH, Services and Health under $1, Protection about $7.70. Localities cannot be ranked on this measure.
+- Food Security, Flexible Grants and Health are the high-activity services (75% of activities); location quotients show WASH only in Bahri and Omdurman and little Health in Khartoum and Jabel Awlia.
+- Partner scorecard: NPA, Core, DRC and Adeela score highest; NRC lowest (10 activities open about 400 days, 16% beneficiary reporting).
+- Duration explains about 1% of grant size; the partner explains 48% and the service 17%.
 
