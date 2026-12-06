@@ -11,7 +11,7 @@ Portfolio project analysing 2023–2024 humanitarian response activities in Khar
 | 4. SQL Analysis | `SQL/SQL_Analysis.sql` (PostgreSQL), `SQL/SQL_Analysis_Results.md`, setup in `SQL/README.md` | Done, validated |
 | 5. Power BI Dashboard | `PowerBI/` model data, DAX, theme, build guide, `Dashboard_Validation.xlsx`; `Humanitarian_Dashboard.pbix` built in Power BI Desktop | Materials done and validated; .pbix to build |
 | 6. Advanced Analysis | `Python/04_Advanced_Analysis.ipynb`, `Reports/Advanced_Analysis_Tables.xlsx`, `Images/Phase6/` | Done, validated |
-| 7. Final Report | `Reports/Final_Analysis_Report.pdf` | Next |
+| 7. Final Report | `Reports/Final_Analysis_Report.pdf` (21 pages, built by `Python/build_final_report.py`) | Done, validated |
 
 ## Setup (Windows + VS Code)
 ```powershell
@@ -63,4 +63,10 @@ Open the folder in VS Code, install the **Python** and **Jupyter** extensions, o
 - Food Security, Flexible Grants and Health are the high-activity services (75% of activities); location quotients show WASH only in Bahri and Omdurman and little Health in Khartoum and Jabel Awlia.
 - Partner scorecard: NPA, Core, DRC and Adeela score highest; NRC lowest (10 activities open about 400 days, 16% beneficiary reporting).
 - Duration explains about 1% of grant size; the partner explains 48% and the service 17%.
+
+## Phase 7 final report
+- `Reports/Final_Analysis_Report.pdf`: 21-page A4 report with the 14 planned sections (executive summary, background, dataset, cleaning, EDA, activities, geography, finance, partners, beneficiaries, key findings, recommendations, limitations, conclusion), a contents page and PDF bookmarks.
+- Every table is recomputed from `Dataset/Cleaned_Dataset.csv` and `Reports/Advanced_Analysis_Tables.xlsx`; the script asserts the key totals (368 activities, $3,299,265.29, 1,159,576 / 650,856 beneficiaries, 340 completed, 17 consistent gender splits) before building.
+- Rebuild with `python Python/build_final_report.py` (needs `reportlab` and `pillow`; uses Arial on Windows).
+- Main recommendations: make beneficiary reporting with a gender and age split mandatory, prioritise Karari and Ombada, close the WASH gap, follow up the 28 open activities ($345,625), and broaden the partner base.
 
